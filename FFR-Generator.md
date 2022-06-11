@@ -1,4 +1,4 @@
-# Feedforward Resonance Audio Generator
+# Feedforward Resonance Audio
 
 A, heirloom of mankind, the quantum harmonic radio! Lost to the ages of vampires or whatever. A modern take on old classics.
 
