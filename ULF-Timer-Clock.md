@@ -34,6 +34,18 @@ This clock would slowly drift in and out of phase, as it uses a one second wait 
 
 As is the simple `B3.adg = 1;` would give us an audio ticker but the attempt is made perhaps to show how the watch debugger could maybe be used.
 
+**Description**
+
+This is the virtual device modelled after the B3 diamond-encrusted-watch. It includes, of course, the timer plus an engine clock like the original.
+
+As for its timekeeping pedigree there is some kerfuffle about skipped ticks, as well if using the engine clock, as above, then it is more unsteady.
+
+Plus, there is concern about the loop used for timing in code, it might require some touch up by the end user to get that code working for runtime.
+
+However, as for the actual device, it is a high-quality device that ticks well, produces realistic tick-tock audio as well as an internal clock debug.
+
+I have not released all of the timekeeping devices made, only this B3. The others were less advanced in gearing and such so I chose not to release them.
+
 **TALK PAGE**
 
 What a wonder! This utilizes some amount of feedback technology to exploit intrinsic rise fall of envelope follower. Simply JSON, EF, plus utility is used!
