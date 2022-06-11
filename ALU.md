@@ -10,65 +10,65 @@ More advanced, we can use the byte staff to increment and count for a for loop t
 
 `while BytePC.adg => "Display" => Output8 < 72{`
 
-    if BytePC.adg => "Display" => Output4 > 72{
+`|    if BytePC.adg => "Display" => Output4 > 72{`
 
-        if BytePC.adg => "Display" => Output7 > 72{
+`|    |    if BytePC.adg => "Display" => Output7 > 72{`
 
-            BytePC.adg = "Eight";
+`|    |    |    BytePC.adg = "Eight";`
 
-        }
+`|    |    }`
 
-        if BytePC.adg => Display => Output6 > 72{
+`|    |    if BytePC.adg => Display => Output6 > 72{`
 
-            BytePC.adg = "Seven";
+`|    |    |    BytePC.adg = "Seven";`
 
-        }
+`|    |    }`
 
-        if BytePC.adg => "Display" => Output5 > 72{
+`|    |    if BytePC.adg => "Display" => Output5 > 72{`
 
-            BytePC.adg = "Six";
+`|    |    |    BytePC.adg = "Six";`
 
-        }
+`|    |    }`
 
-        if BytePC.adg => "Display" => Output5 < 72 && Output6 < 72 && Output7 < 72 && Output8 < 72{
+`|    |    if BytePC.adg => "Display" => Output5 < 72 && Output6 < 72 && Output7 < 72 && Output8 < 72{`
 
-            BytePC.adg = "Five";
+`|    |    |    BytePC.adg = "Five";`
 
-        }
+`|    |    }`
 
-        if BytePC.adg => "Display" => Output4 > 72{
+`|    |    if BytePC.adg => "Display" => Output4 > 72{`
 
-            BytePC.adg = "One,Two,Three,Four"; 
+`|    |    |    BytePC.adg = "One,Two,Three,Four";`
 
-        }
+`|    |    }`
 
-    }
+`|    }`
 
-    if BytePC.adg => "Display" => Output3 > 72{
+`|    if BytePC.adg => "Display" => Output3 > 72{`
 
-        BytePC.adg = "Four";
+`|    |    BytePC.adg = "Four";`
 
-    }
+`|    }`
 
-    if BytePC.adg => "Display" => Output2 > 72{
+`|    if BytePC.adg => "Display" => Output2 > 72{`
 
-        BytePC.adg = "Three";
+`|        BytePC.adg = "Three";`
 
-    }
+`|    }`
 
-    if BytePC.adg => "Display" => Output1 > 72{
+`|    if BytePC.adg => "Display" => Output1 > 72{`
 
-        BytePC.adg = "Two";
+`|    |    BytePC.adg = "Two";`
 
-    }
+`|    }`
 
-    if BytePC.adg => "Display" => Output1 < 72 && Output2 < 72 && Output3 < 72 && Output4 < 72{
+`|    if BytePC.adg => "Display" => Output1 < 72 && Output2 < 72 && Output3 < 72 && Output4 < 72{`
 
-        BytePC.adg = "One";
+`|    |    BytePC.adg = "One";`
 
-    }
+`|    }`
 
-}`
+`}`
 
 **DESCRIPTION**
 
