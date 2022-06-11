@@ -18,6 +18,16 @@ As well you will need master input tracks for the rest of the clients given, not
 
 If you were having problems, it likely will be due to not connecting the audio input, this can be remedied with a dropdown menu acquisition of input.
 
+**Description**
+
+This is where we try to make the server in client. We have taken a typical group chat assembly, and HORRIBLY INEFFIECENTLY put it all to run on 1 track.
+
+This of course because the ableton runs all the process on a single thread if given a single track, by design. So, we have one-upped the inefficiency.
+
+This is meant as a tongue in cheek gesture to greater social forces, which desire ever greater functionality of products in a capitalist primary effort.
+
+Thus, we have taken what could be function of entire system and put it all into just single effect! There are four of them, all be slightly different.
+
 **TALK PAGE**
 
 1. Drop single remote sample utility pre main chain. This connects you to up to 4 (or more) others as well as sends the voice to the master group out.
