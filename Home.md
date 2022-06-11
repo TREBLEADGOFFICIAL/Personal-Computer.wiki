@@ -10,6 +10,8 @@ This the wiki where we talk about working on this effect system for it.
 
 [Keybind](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Keybind)
 
+[Random Dice](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Random-Dice)
+
 [Remote Sampling Utility](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/RSU-RMT)
 
 [Revision Tracker](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Revision-Tracker)
