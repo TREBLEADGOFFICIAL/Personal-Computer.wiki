@@ -1,4 +1,4 @@
-# Group Chat
+# Audio Mixer For Voice
 
 1. Drop single remote sample utility pre main chain. This connects you to up to 4 (or more) others as well as sends the voice to the master group out.
 
@@ -8,4 +8,4 @@ This is pretty easy to get wrong, however. It may lead to massive feedback appea
 
 Four group chat are provided each of which will provide a master recording track of all users but not individual which is specified above.
 
-To note as far as I know ableton only provides a single recording track so you might have difficulty if you are using just a single live.
+To note as far as I know ableton only provides a single recording track so you might have difficulty if you were using just a single live.
