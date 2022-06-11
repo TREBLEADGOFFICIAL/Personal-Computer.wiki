@@ -1,0 +1,5 @@
+Welcome to the Personal-Computer wiki! This is the Jake Dog's wiki.
+
+This the wiki where we talk about working on this effect system for it.
+
+# Goto wiki on individual effects below, there is much about it therein!
