@@ -14,7 +14,7 @@ FOR EXAMPLE: you might use the utility as following to add some crosstalk betwee
 
 `DROP IT TOUCHER AUDIO4 POST;`
 
-This will mix between the four tracks allowing for voice communication, unfourtonately it is a little dangerous with degree of possible feedback!
+This will mix between the four tracks allowing for voice communication, unfortunately it is a little dangerous with degree of possible feedback!
 
 In addition, this effect is highly useful with revision tracker or keybind. This to form the connection between them, which otherwise is difficult!
 
