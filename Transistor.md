@@ -10,7 +10,7 @@ To use the transistor, see below for some example on how to use it for example t
 
 `if RAMBYTE.adg => 3 > 72{`
 
-`|    print("Un");`
+`|    print("Un.");`
 
 `|    RAMBYTE.adg = 2;`
 
