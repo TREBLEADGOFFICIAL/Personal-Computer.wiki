@@ -20,6 +20,16 @@ In addition, this effect is highly useful with revision tracker or keybind. This
 
 But again, there is the danger here of feedback when used actively. Once set up, however, there is no additional danger of feedback beyond its setup.
 
+**Description**
+
+These AIR effects add crosstalk. Thus, this can be great for mixing audio, especially voice, but also has the danger of feedback as it is routing audio.
+
+In addition, they can be used 1-2, where they provide a pre-post link between effects. This is very useful for communicating audio between other effects.
+
+They, indeed, mix between the tracks at the portion where they are dropped between the initial track as well. They have three total drop points per each.
+
+Always remember to watch for feedback regions! For example, should not drop internal at master/return, at least without first enabling "sends only" mode.
+
 **TALK PAGE**
 
 Use the remote sampling utility at XY drop point! Use only one pollen per effect chain.
