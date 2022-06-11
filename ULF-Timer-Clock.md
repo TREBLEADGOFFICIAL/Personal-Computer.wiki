@@ -1,5 +1,35 @@
 # B3 ULF Watch Timer
 
+**Introduction**
+
+This is a clock or timer device clocked at around a single hertz. It outputs a relatively steady clock signal in the recent update of live 6/11/2022.
+
+See below for some hypothetical code upon how exactly one might use the effect to generate an incrementation at the variable given, alfa as in A.
+
+`var a = 0`
+
+`B3.adg = 1;`
+
+`while a < 3600{`
+
+`|    lazy while B3.adg => "OutputXYZ" => Engine Clock < 72{`
+
+`|    |    WAIT 1s;`
+
+`|    |    if B3.adg => "OutputXYZ" => Engine Clock > 72{`
+
+`|    |    |    a += 1;`
+
+`|    |    {`
+
+`}`
+
+This clock would slowly drift in and out of phase, as it uses a one second wait and a non-integer second timing for the actual clock timer.
+
+As is a simple `B3.adg = 1;` would give us an audio ticker but the attempt is made perhaps to show how the watch debugger could maybe be used.
+
+**TALK PAGE**
+
 What a wonder! This utilizes some amount of feedback technology to exploit intrinsic rise fall of envelope follower. Simply JSON, EF, plus utility is used!
 
 To use at the ticking function just bring the winding high... To use more advanced access display then you have a pretty standard clock output from macro.
