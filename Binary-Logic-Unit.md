@@ -1,4 +1,4 @@
-# BLU
+# Binary Logic Unit
 
 **Introduction**
 
