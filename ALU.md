@@ -1,5 +1,77 @@
 # Arithmetic Logic Unit
 
+**Introduction**
+
+The arithmetic logic unit counts numbers. It takes the count of the number of knobs that are high.
+
+FOR EXAMPLE: `ByteStaff.adg = 1,2,3;` returns a true if we then call `if ByteStaff.adg => "Display" => Output3 > 72`
+
+More advanced, we can use the byte staff to increment and count for a for loop triggered by the single microprocessor.
+
+`while BytePC.adg => "Display" => Output8 < 72{`
+
+    if BytePC.adg => "Display" => Output4 > 72{
+
+        if BytePC.adg => "Display" => Output7 > 72{
+
+            BytePC.adg = "Eight";
+
+        }
+
+        if BytePC.adg => Display => Output6 > 72{
+
+            BytePC.adg = "Seven";
+
+        }
+
+        if BytePC.adg => "Display" => Output5 > 72{
+
+            BytePC.adg = "Six";
+
+        }
+
+        if BytePC.adg => "Display" => Output5 < 72 && Output6 < 72 && Output7 < 72 && Output8 < 72{
+
+            BytePC.adg = "Five";
+
+        }
+
+        if BytePC.adg => "Display" => Output4 > 72{
+
+            BytePC.adg = "One,Two,Three,Four"; 
+
+        }
+
+    }
+
+    if BytePC.adg => "Display" => Output3 > 72{
+
+        BytePC.adg = "Four";
+
+    }
+
+    if BytePC.adg => "Display" => Output2 > 72{
+
+        BytePC.adg = "Three";
+
+    }
+
+    if BytePC.adg => "Display" => Output1 > 72{
+
+        BytePC.adg = "Two";
+
+    }
+
+    if BytePC.adg => "Display" => Output1 < 72 && Output2 < 72 && Output3 < 72 && Output4 < 72{
+
+        BytePC.adg = "One";
+
+    }
+
+}`
+
+## TALK PAGE
+
 Call the arithmetic logic unit at exterior macro-1, to macro-8.
 
 For example it counts the bit, 1 + 2 + 3 input equals output 3.
