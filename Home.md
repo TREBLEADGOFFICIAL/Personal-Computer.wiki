@@ -1,6 +1,6 @@
 Welcome to Personal-Computer wiki! This the Jake Dog's wiki. Looking for info?
 
-This wiki where we talk about working on the effect system is surely for it.
+This wiki where we talk about working on the effect system is sure for it.
 
 # Goto wiki on individual effects below!
 
