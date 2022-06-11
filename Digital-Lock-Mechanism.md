@@ -1,4 +1,4 @@
-# Digital Lock Assembly Usage
+# Digital Lock Assembly
 
 **Introduction**
 
