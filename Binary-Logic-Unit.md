@@ -1,5 +1,25 @@
 # BLU
 
+**Introduction**
+
+The binary system adds together two sets of three bits to three bits. Thus, it will crunch numbers if used alone!
+
+For example, we can use this system to add together binary three and four, or any up combination to sum eight.
+
+EXAMPLE CODE;
+
+`RareDuope2.adg = "0x001,0x010,00x100"`
+
+`if RareDuope2.adg => "Display" => Output7 > 72{`
+
+    print("Expected Result.");
+
+}`
+
+As we can see if we could run it, it can think for itself, at least in some capacity.
+
+**TALK PAGE**
+
 Use the binary logic unit at 0x and 0xx ABC, for example 0x010 for a high bit four.
 
 It can only add to eight, so it is definitely a junior effect not the master less elegant effect.
