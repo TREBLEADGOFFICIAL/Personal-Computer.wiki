@@ -16,4 +16,6 @@ This the wiki where we talk about working on this effect system for it.
 
 [Revision Tracker](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Revision-Tracker)
 
+[Telephone Extension System](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Telephone-Extension)
+
 [Transistor](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Transistor)
