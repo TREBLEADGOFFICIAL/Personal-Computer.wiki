@@ -1,4 +1,4 @@
-# Random Dice
+# DB_RANDOM
 
 This includes the D16 plus also 2 others which are muddled in there somewhere which generate four numbers. The D16 of course gens sixteen.
 
