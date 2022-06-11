@@ -22,6 +22,8 @@ FOR EXAMPLE; we can see the usage of this effect to not trigger the disagreement
 
 In additional usage one could also use the keybind in order to allow for even remote control over the trading.
 
+If indeed, one participant readies early then that is what will trigger the disagreement macro parameter control.
+
 **TALK PAGE**
 
 Ah, this one requires a bit of effort to use as it is heavyweight. As well some effects need to be turned on, the room lock.
