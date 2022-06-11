@@ -1,5 +1,24 @@
 # Remote Sampling Utility
 
+**Introduction**
+
+The remote sampling utility adds crosstalk between tracks at drop points. To use, drop internal rack where there are no feedback point availible.
+
+FOR EXAMPLE: you might use the utility as following to add some crosstalk between points for example, to allow for a voice chat between tracks.
+
+`DROP AIR2 AUDIO3 POST`;
+`DROP IT HOLDER MIDI1 POST`;
+`DROP IT SQUEEZER MIDI2 POST`;
+`DROP IT TOUCHER AUDIO4 POST`;
+
+This will mix between the four tracks allowing for voice communication, unfourtonately it is a little dangerous with degree of possible feedback!
+
+In addition, this effect is highly useful with revision tracker or keybind. This to form the connection between them, which otherwise is difficult!
+
+But again, there is the danger here of feedback when used actively. Once set up, however, there is no additional danger of feedback beyond its setup.
+
+**TALK PAGE**
+
 Use the remote sampling utility at XY drop point! Use only one pollen per effect chain.
 
 DANGER: Do not cross pollinate! Extreme danger of feedback if using more than one per track.
