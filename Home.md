@@ -39,3 +39,5 @@ This wiki where we talk about working on the effect system is sure for it.
 [Individual Lock Component](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Individual-Virtual-Lock)
 
 [Old Rev Fax Machine](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Fax-Machine-Boolean)
+
+**Full Encyclopedia Available** [Here is the link.](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Ableton-Computers)
