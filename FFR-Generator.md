@@ -1,5 +1,23 @@
 # Feedforward Resonance Audio
 
+**Introduction**
+
+These effects generate wondrous wizarding audio. Load the effect to play the demo track.
+
+ADVANCED USAGE: To modify the effect, patch parameters or modify tune and filter settings.
+
+For example there might be controls: `TUNE Corpus XYZ 440.00` or `FILTERWIDTH Corpus ZBY 3.00`.
+
+In theory this can produce quite a few noises when given patching (challenge: make humanlike voice).
+
+**TALK PAGE**
+
+There is no integer system within these effects. Load the effect into debug in order to change its song played, some work required.
+
+If simply loaded these effects will play audio, but they do not have specific processing heritage like most all the rest here.
+
+However, they are still provided as the personal-computer's primary audio chip, a count of two feedforward resonance audio groups.
+
 A, heirloom of mankind, the quantum harmonic radio! Lost to the ages of vampires or whatever. A modern take on old classics.
 
 RAPPER'S USAGE TIPS: You can patch tune, filter parameters, and others in the arrangement menu accessible with the tab button.
