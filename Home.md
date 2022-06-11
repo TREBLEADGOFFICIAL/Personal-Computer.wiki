@@ -37,3 +37,5 @@ This wiki where we talk about working on the effect system is sure for it.
 [Food Order System](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Self-Pingback-Scriber)
 
 [Individual Lock Component](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Individual-Virtual-Lock)
+
+[Old Rev Fax Machine](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Fax-Machine-Boolean)
