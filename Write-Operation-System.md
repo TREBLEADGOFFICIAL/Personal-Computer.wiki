@@ -1,4 +1,4 @@
-# Byte's Writer Utility
+# Applied Writer Utility
 
 **Introduction**
 
