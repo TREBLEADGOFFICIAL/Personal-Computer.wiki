@@ -70,7 +70,7 @@ More advanced, we can use the byte staff to increment and count for a for loop t
 
 }`
 
-## TALK PAGE
+**TALK PAGE**
 
 Call the arithmetic logic unit at exterior macro-1, to macro-8.
 
