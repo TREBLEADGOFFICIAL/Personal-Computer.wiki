@@ -32,6 +32,18 @@ Then, we have the number on the second device now not the first, which allows to
 
 Thus, in extension it allows for the transmission of up to an eight-signal across 300HZ by 14.5KHZ audio bandwidth.
 
+**Description**
+
+This is the major blockchain effect. When given appropriate tick-high information passing, it is hypothesized to carry signal to infinite iteration.
+
+This star of the show gives us the ability for all kinds of functionality including keybind, feature accumulation, and as I said probably blockchain.
+
+I have not hashed out the primary blockchain utilization code, this functionality of discrete-hash-based cryptography is merely purported function.
+
+Rather, I focused upon heritage and build of effects themselves rather than ulterior utilization of effects in the, albeit unsupported, code mass.
+
+That said, the code, if it was actualized, accepts input through Keybind. This wherein the depth of gem-collect utilization is given by control. 
+
 **TALK PAGE**
 
 Use keybind one with two! Client Input Pins = Server Output Pins. Self-similar wares! Carbon copy features of signal in excessive serial usage!
