@@ -132,7 +132,7 @@ To elaborate, the system triggers knob count in opposite order side one (0x000) 
 
 **TALK PAGE**
 
-Use the binary logic unit at 0x and 0xx ABC, for example 0x010 for a high bit four.
+Use the binary logic unit at 0x and 0xx ABC, for example 0x010 (sic: 0x100) for a high bit four.
 
 It can only add to eight, so it is definitely a junior effect not the master less elegant effect.
 
