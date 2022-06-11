@@ -318,7 +318,7 @@ To use the keybind see the example code below which shows how to set up the keyb
 
 `if KeybindY => "Display" => Output3 > 72{`
 
-`|    KeybindY = "One,Two,Three";`
+`|    KeybindY = "Three";`
 
 `}`
 
