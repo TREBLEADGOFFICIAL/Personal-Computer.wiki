@@ -6,13 +6,13 @@ The remote sampling utility adds crosstalk between tracks at drop points. To use
 
 FOR EXAMPLE: you might use the utility as following to add some crosstalk between points for example, to allow for a voice chat between tracks.
 
-`DROP AIR2 AUDIO3 POST`;
+`DROP AIR2 AUDIO3 POST;`
 
-`DROP IT HOLDER MIDI1 POST`;
+`DROP IT HOLDER MIDI1 POST;`
 
-`DROP IT SQUEEZER MIDI2 POST`;
+`DROP IT SQUEEZER MIDI2 POST;`
 
-`DROP IT TOUCHER AUDIO4 POST`;
+`DROP IT TOUCHER AUDIO4 POST;`
 
 This will mix between the four tracks allowing for voice communication, unfourtonately it is a little dangerous with degree of possible feedback!
 
