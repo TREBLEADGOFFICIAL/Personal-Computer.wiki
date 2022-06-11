@@ -35,3 +35,5 @@ This wiki where we talk about working on the effect system is sure for it.
 [Zenfalls™ Lite](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Zenfalls%E2%84%A2-Lite)
 
 [Food Order System](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Self-Pingback-Scriber)
+
+[Individual Lock Component](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Individual-Virtual-Lock)
