@@ -8,6 +8,8 @@ This the wiki where we talk about working on this effect system for it.
 
 [Binary Logic Unit](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Binary-Logic-Unit)
 
+[Digital Locking Mechanism](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Digital-Lock-Mechanism)
+
 [FFR Generator](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/FFR-Generator)
 
 [Keybind](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Keybind)
@@ -23,7 +25,5 @@ This the wiki where we talk about working on this effect system for it.
 [Transistor](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Transistor)
 
 [ULF Timer Clock](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/ULF-Timer-Clock)
-
-[Virtual Locking Mechanism](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Virtual-Locking-Mechanism)
 
 [Zenfalls™ Lite](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Zenfalls%E2%84%A2-Lite)
