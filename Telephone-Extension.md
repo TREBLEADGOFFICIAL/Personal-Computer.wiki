@@ -18,6 +18,10 @@ See below for some example code on how to dial extension twenty-seven, as well b
 
 `};`
 
+The idea of this code is that we will open a chat communication between Audio Track 5 and Audio Track 6 with Audio Track 5 as the master voice provider.
+
+However, we will do it only if the extension is dialed. In theory we could extend this code all the way to provide 63 different one-time use local calls.
+
 **TALK PAGE**
 
 This is a great one! It does not go all the way, to an overflow 64, but to the 63! To work the device, see above to convert between octal to decimal.
