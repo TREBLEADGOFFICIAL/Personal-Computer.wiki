@@ -70,6 +70,16 @@ More advanced, we can use the byte staff to increment and count for a for loop t
 
 }`
 
+**DESCRIPTION**
+
+These ALU effects variously use Meldas plus Transistors. This allows us to check from base transistor logic at the permutations.
+
+The process of additive permutation check is more efficient than a naive permutation check which has to account for all possibility.
+
+In addition, these meldas use a down pusher where integers are removed from reckoning by the high integer, pushing low all the lower integers.
+
+Most of these ALUs are provided as the 2bit x 2bit which does not account for the final permutation check leaving two sets of ulterior variable.
+
 **TALK PAGE**
 
 Call the arithmetic logic unit at exterior macro-1, to macro-8.
