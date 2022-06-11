@@ -1,5 +1,29 @@
 # PRNG Generator
 
+**Introduction**
+
+In, regards to, the sixteen-sided dice, and how indeed to use them! See the example code below for some usage instructions on how to roll number seven.
+
+This is, specifically, a routine which should try to roll the dice for approximately ten random cycles, and, can be repeated (mostly) to roll a number.
+
+The general idea here is we bring the Wind control high, then low, and it will randomize the functions Macro output at one of two of the internal racks.
+
+`D16.adg = "Wind";`
+
+`WAIT 250ms;`
+
+`D16.adg = "Wind";`
+
+`if D16.adg => "Morty Dice" => OUTPUT_7 > 72{`
+
+`|    print("jackpot");`
+
+`}`
+
+This protocol should result in a random number appearing each time the code is called. (The actual function call might be slightly different).
+
+**TALK PAGE**
+
 This includes the D16 plus also 2 others which are muddled in there somewhere which generate four numbers. The D16 of course gens sixteen.
 
 You will have to debug the effect with ableton to find the 2 other usages which I have never learned, but the D16 usage is as follows, right below.
