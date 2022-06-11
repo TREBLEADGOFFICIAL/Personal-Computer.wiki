@@ -20,6 +20,16 @@ As we can see if we could run it, it can think for itself, at least in some capa
 
 However, like I said the breadth is half of what it may be to add each number in full.
 
+**Description**
+
+This effect is similar in nature to the Arithmetic Logic Unit but has additional input functionality that allows it to add.
+
+Binary counts unique per actual number so a simple MAND gate is used to generate the initial bit input to the subinput system.
+
+The subinput allows for the system to trigger knob count to eight. These feed the primary logic which is identical to the 3bit ALU.
+
+To elaborate, the system triggers knob count in opposite order side one (0x000) for one to eight and side two (00x000) eight to one.
+
 **TALK PAGE**
 
 Use the binary logic unit at 0x and 0xx ABC, for example 0x010 for a high bit four.
