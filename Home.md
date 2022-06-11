@@ -7,3 +7,5 @@ This the wiki where we talk about working on this effect system for it.
 [Transistor](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Transistor)
 
 [Arithmetic Logic Unit](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/ALU)
+
+[Binary Logic Unit](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Binary-Logic-Unit)
