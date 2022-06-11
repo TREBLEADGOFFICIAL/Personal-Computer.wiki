@@ -24,6 +24,8 @@ This protocol should result in a random number appearing each time the code is c
 
 **Description**
 
+This is the local bae's equivalent to elliptic curve cryptography, the stochastic dice or random engine, described herein as the D16 effect system.
+
 If the code is run to infinity, then assuming all things else equal and functional, it will produce every of the numbers to sixteen, almost always.
 
 As well the code generates numbers relatively quickly, 40HZ is the upper speed of swappage. Thus, if polled for specific number it goes low quickly.
