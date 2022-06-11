@@ -8,6 +8,8 @@ This wiki where we talk about working on the effect system is sure for it.
 
 [Binary Logic Unit](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Binary-Logic-Unit)
 
+[Custom Arithmetic Logic](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Custom-ALU)
+
 [Digital Locking Mechanism](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Digital-Lock-Mechanism)
 
 [FFR Generator](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/FFR-Generator)
