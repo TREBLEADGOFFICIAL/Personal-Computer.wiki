@@ -1,10 +1,10 @@
-Welcome to the Personal-Computer wiki! This is the Jake Dog's wiki.
+Welcome to Personal-Computer wiki! This the Jake Dog's wiki. Looking for info?
 
-This the wiki where we talk about working on this effect system for it.
+This wiki where we talk about working on this effect system just for it.
 
 # Goto wiki on individual effects below!
 
-[Arithmetic Logic Unit](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/ALU)
+[Arithmetic Logic Unit](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Arithmetic-Logic-Unit)
 
 [Binary Logic Unit](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Binary-Logic-Unit)
 
