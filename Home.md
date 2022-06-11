@@ -8,9 +8,9 @@ This the wiki where we talk about working on this effect system for it.
 
 [Binary Logic Unit](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Binary-Logic-Unit)
 
-[DB_RANDOM](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/DB_RANDOM)
-
 [Keybind](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Keybind)
+
+[Pseudo-Random Number Generation](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/PRNG-Generator)
 
 [Remote Sampling Utility](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/RSU-RMT)
 
