@@ -14,7 +14,7 @@ See the example code below for how one may for example set an initial key of thr
 
 `}`
 
-By spooky, barker, there is the concern that perhaps this effect even would be granted an adults-only/AO ESRB rating if it were given.
+By spooky, barker, there is the concern that perhaps this effect even would be granted a mature/M ESRB rating if it were given.
 
 That is to say that keep in mind that I am a human working as the best dorge I can and that I am not perfect so that there is some mat.
 
