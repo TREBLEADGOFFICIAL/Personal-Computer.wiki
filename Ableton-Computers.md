@@ -4,11 +4,11 @@ _Arithmetic Logic Unit_
 
 **Introduction**
 
-The arithmetic logic unit counts numbers. It takes the count of the number of knobs that are high.
+The arithmetic logic unit counts numbers. It takes the count of the number of knobs that are at the high point.
 
 FOR EXAMPLE: `ByteStaff.adg = 1,2,3;` returns a true if we then call `if ByteStaff.adg => "Display" => Output3 > 72`
 
-More advanced, we can use the byte staff to increment and count for a for loop triggered by the single microprocessor.
+More advanced, we can use the similar split adder in incrementing and counting a "for" loop triggered exclusively by device.
 
 `while BytePC.adg => "Display" => Output8 < 72{`
 
