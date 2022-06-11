@@ -1,4 +1,4 @@
-# Virtual Lock Assembly Usage
+# Digital Lock Assembly Usage
 
 Ah, this one requires a bit of effort to use as it is heavyweight. As well some effects need to be turned on, the room lock.
 
