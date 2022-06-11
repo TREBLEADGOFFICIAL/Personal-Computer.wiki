@@ -2,9 +2,9 @@
 
 **Introduction**
 
-This is a clock or timer device clocked at around a single hertz. It outputs a relatively steady clock signal in the recent update of live 6/11/2022.
+This is a clock or timer device clocked at around a single hertz. It outputs a relatively steady clock signal in the recent update of 6/11/2022.
 
-See below for some hypothetical code upon how exactly one might use the effect to generate an incrementation at the variable given, alfa as in A.
+See below for some hypothetical code upon how exactly one might use the effect to generate an incrementation for the variable time given, one hour.
 
 `var a = 0`
 
@@ -22,11 +22,17 @@ See below for some hypothetical code upon how exactly one might use the effect t
 
 `|    |    {`
 
+`|    if a = 3599{`
+
+`|    |    print("Immediately Stopping.")`
+
+`|    }`
+
 `}`
 
 This clock would slowly drift in and out of phase, as it uses a one second wait and a non-integer second timing for the actual clock timer.
 
-As is a simple `B3.adg = 1;` would give us an audio ticker but the attempt is made perhaps to show how the watch debugger could maybe be used.
+As is the simple `B3.adg = 1;` would give us an audio ticker but the attempt is made perhaps to show how the watch debugger could maybe be used.
 
 **TALK PAGE**
 
