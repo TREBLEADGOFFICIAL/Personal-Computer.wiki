@@ -1,0 +1,802 @@
+_Arithmetic Logic Unit_
+
+**Introduction**
+
+The arithmetic logic unit counts numbers. It takes the count of the number of knobs that are high.
+
+FOR EXAMPLE: `ByteStaff.adg = 1,2,3;` returns a true if we then call `if ByteStaff.adg => "Display" => Output3 > 72`
+
+More advanced, we can use the byte staff to increment and count for a for loop triggered by the single microprocessor.
+
+`while BytePC.adg => "Display" => Output8 < 72{`
+
+`|    if BytePC.adg => "Display" => Output4 > 72{`
+
+`|    |    if BytePC.adg => "Display" => Output7 > 72{`
+
+`|    |    |    BytePC.adg = "Eight";`
+
+`|    |    }`
+
+`|    |    if BytePC.adg => Display => Output6 > 72{`
+
+`|    |    |    BytePC.adg = "Seven";`
+
+`|    |    }`
+
+`|    |    if BytePC.adg => "Display" => Output5 > 72{`
+
+`|    |    |    BytePC.adg = "Six";`
+
+`|    |    }`
+
+`|    |    if BytePC.adg => "Display" => Output5 < 72 && Output6 < 72 && Output7 < 72 && Output8 < 72{`
+
+`|    |    |    BytePC.adg = "Five";`
+
+`|    |    }`
+
+`|    |    if BytePC.adg => "Display" => Output4 > 72{`
+
+`|    |    |    BytePC.adg = "One,Two,Three,Four";`
+
+`|    |    }`
+
+`|    }`
+
+`|    if BytePC.adg => "Display" => Output3 > 72{`
+
+`|    |    BytePC.adg = "Four";`
+
+`|    }`
+
+`|    if BytePC.adg => "Display" => Output2 > 72{`
+
+`|        BytePC.adg = "Three";`
+
+`|    }`
+
+`|    if BytePC.adg => "Display" => Output1 > 72{`
+
+`|    |    BytePC.adg = "Two";`
+
+`|    }`
+
+`|    if BytePC.adg => "Display" => Output1 < 72 && Output2 < 72 && Output3 < 72 && Output4 < 72{`
+
+`|    |    BytePC.adg = "One";`
+
+`|    }`
+
+`}`
+
+**DESCRIPTION**
+
+These ALU effects variously use Meldas plus Transistors. This allows us to check from base transistor logic at the permutations.
+
+The process of additive permutation check is more efficient than a naive permutation check which has to account for all possibility.
+
+In addition, these meldas use a down pusher where integers are removed from reckoning by the high integer, pushing low all the lower integers.
+
+Most of these ALUs are provided as the 2bit x 2bit which does not account for the final permutation check leaving two sets of ulterior variable.
+
+**TALK PAGE**
+
+Call the arithmetic logic unit at exterior macro-1, to macro-8.
+
+For example it counts the bit, 1 + 2 + 3 input equals output 3.
+
+Some ALU use two side technology, while other are fully melded at 8 outputs.
+
+For four, wherein they have five to eight equal the equivalent of one to four, at plus (+) four.
+
+Look at playground example for incrementing in for loop (you can look for it in directory repo main).
+
+For the most part the ALU are around 240KB however some are larger, 440KB (double ALU in power supply).
+
+A nice part about these ALU is they accept any order of input so could be used for voting in online games possibly!
+
+_Binary Logic Unit_
+
+**Introduction**
+
+The binary system adds together two sets of three bits to three bits. Thus, it will crunch numbers if used alone!
+
+For example, we can use this system to add together binary three and four, or any up combination to sum eight.
+
+EXAMPLE CODE;
+
+`RareDuope2.adg = "0x001,0x010,00x100"`
+
+`if RareDuope2.adg => "Display" => Output7 > 72{`
+
+    print("Expected Result.");
+
+}`
+
+As we can see if we could run it, it can think for itself, at least in some capacity.
+
+However, like I said the breadth is half of what it may be to add each number in full.
+
+**Description**
+
+This effect is similar in nature to the Arithmetic Logic Unit but has additional input functionality that allows it to add.
+
+Binary counts unique per actual number so a simple MAND gate is used to generate the initial bit input to the subinput system.
+
+The subinput allows for the system to trigger knob count to eight. These feed the primary logic which is identical to the 3bit ALU.
+
+To elaborate, the system triggers knob count in opposite order side one (0x000) for one to eight and side two (00x000) eight to one.
+
+**TALK PAGE**
+
+Use the binary logic unit at 0x and 0xx ABC, for example 0x010 for a high bit four.
+
+It can only add to eight, so it is definitely a junior effect not the master less elegant effect.
+
+These specific macros are one to three and five to eight for the rightward incrementing bits of effect.
+
+EXAMPLE COMBINATIONS: 0x001 + 0x001 = Output 2, 0x010 + 0xx001 = Output 3, 0x100 + 0x010 + 0x001 + 0xx001 = Output 8.
+
+These actually are given as one word as output alphanumeric, one word, for the integers one to eight (zero is not fully calculated).
+
+_Custom Arithmetic Logic Unit_
+
+**Introduction**
+
+These effects utilize a double byte (2X) at bit count. They also have been engineered without the use of seven, which reads four in both.
+
+See the below example code for how this may be run, as well there is some more description below. These effects are relatively uncursed.
+
+`ByteInteger.adg = "One,Two,Three,Uno,Dos,Tres,Quatro";`
+
+`if ByteInteger.adg => "Display" => Output3 > 72{`
+
+`|    if ByteInteger.adg => "Display0" => Output4 > 72{`
+
+`|    |    ByteInteger.adg = "Four,Five,Cinco";`
+
+`|    }`
+
+`}`
+
+`if ByteInteger.adg => "Display" => Output5 > 72;`
+
+`|    if ByteInteger.adg => "Display0" => Output5 > 72{`
+
+`|    |    print("555 Interstellar!");`
+
+`|    |    ByteInteger.adg = "One,Two,Three,Four,Five";`
+
+`|    |    ByteInteger.adg = "Uno,Dos,Tres,Quatro,Cinco";`
+
+`}`
+
+This, if we did indeed step through it, it increments at two places, to generate a double five every time.
+
+If we did not reset it at the end, we would see that the effect would only generate it once (a single time).
+
+This reset in question is the "One-Five" plus the "Uno-Cinco", pardon me if the spanish verbage is slightly off.
+
+**Description**
+
+This effect utilizes two of the byte adder but due to presumed double class utilization issues, I have glitched them at the seven input pin.
+
+That will allow for in total 4 bits to be accessed in two sides of 3bits, less the seven of course which cannot be used in half of each.
+
+Overall, this was a good experiment, but clumsiness or fate intervened in favor of imperfection, this effect is thus missing the seven.
+
+CLARIFICATION: This is the "output seven" that is missing. This output failed because of developer dexterity error in the build assembly. 
+
+**TALK PAGE**
+
+This code should work in the future but does not now as it assumes one can call ableton from swift (this is for the far future work).
+
+However, it is hypothetically sound to step through manually of course with the assistance of ableton they (should) be readily accessible.
+
+If you are having problems with in ableton, then I have made a grave error as I have intended to make the effects use homogenous stock directory.
+
+Overall, this effect should also sometimes be used to count a "for" loop or also to merely count "in the for" loop, with a 72 modulo cycle.
+
+As well this effect can be used as the functions of the other arithmetic and other similar devices to trigger external control of things.
+
+_Digital Lock Assembly_
+
+**Introduction**
+
+This effect requires specific activation. That is to say that the effect needs to be activated in an order.
+
+FOR EXAMPLE; we can see the usage of this effect to not trigger the disagreement in the example code below.
+
+`No Crime.adg = "Madran1"`
+
+`No Crime.adg = "Angeline";`
+
+`No Crime.adg = "Madran2";`
+
+`No Crime.adg = "Corpulus";`
+
+`if No Crime.adg => "Kajiht Trade" => Agree > 72{`
+
+`|    print("Trade Confirmed");`
+
+`}`
+
+In additional usage one could also use the keybind in order to allow for even remote control over the trading.
+
+If indeed, one participant readies early, then that is what will trigger the disagreement macro parameter control.
+
+**Description**
+
+This effect was one of the first created! It is a door lock system or variously a trading system, some form of security locking system.
+
+In inclusion twenty of the locks were included with this effect, but they all require a device on. For example one is "Common Soul"...
+
+In theme this effect is heavily kajiht themed, to the point. It also is known that there is an old revision of the effect with aggression.
+
+This old revision was not provided as it disabled some of the intrinsic locking capability of the device and caused amethyst-induced aggression.
+
+**TALK PAGE**
+
+Ah, this one requires a bit of effort to use as it is heavyweight. As well some effects need to be turned on, the room lock.
+
+USAGE NOTES: Unitary accessible at all hi. Trade one of low row high at a time as successful trade, some disagreement possible!
+
+As well the individual cat actions of two each are availible from the cat action exterior, brits required for the trade success!
+
+For example trigger One, Two to trigger QuestC1 and OneQues. Additional Three, Four to trigger QuestC2, OneQues. And TwoQues. All high.
+
+This is for the internal effects. Like I said the main function, totally availible, of the locking mechanism proper exterior, works though.
+
+NOTES: This would require a device on for the effect to result in any function appearing. Without, there is no way to get into internal effects.
+
+NOTES2: Some other effects, the garlick aroma chemical effects, were also similar in function and call to the internal lock that is turned off here.
+
+_Feedforward Resonance Audio_
+
+**Introduction**
+
+These effects generate wondrous wizarding audio. Load the effect to play the demo track.
+
+ADVANCED USAGE: To modify the effect, patch parameters or modify tune and filter settings.
+
+For example there might be controls: `TUNE Corpus XYZ 440.00` or `FILTERWIDTH Corpus ZBY 3.00`.
+
+In theory this can produce quite a few noises when given patching (challenge: make humanlike voice).
+
+**Description**
+
+This effect utilizes zero-additional-latency structuring to keep the overall latency below 128, that is to say it was parallel-arranged.
+
+In structure, it feeds corpuses into more corpuses, plus some amount of M4L modulation was added for musicality in the overall effect.
+
+The overall tone of the radio requires some notching out in our build. To note it is very difficult overall to patch this radio apparatus.
+
+To patch probably over two dozen corpus-tune-parameter need to be adjusted (and others). Thus, it is a high task to use beyond the demoed mode!
+
+Additionally, I do not know if my challenge is possible natively with just the effect. To make humanistic voice in the first place is very difficult!
+
+**TALK PAGE**
+
+There is no integer system within these effects. Load the effect into debug in order to change its song played, some work required.
+
+If simply loaded these effects will play audio, but they do not have specific processing heritage like most all the rest here.
+
+However, they are still provided as the personal-computer's primary audio chip, a count of two feedforward resonance audio groups.
+
+A, heirloom of mankind, the quantum harmonic radio! Lost to the ages of vampires or whatever. A modern take on old classics.
+
+RAPPER'S USAGE TIPS: You can patch tune, filter parameters, and others in the arrangement menu accessible with the tab button.
+
+To use as is it will play a demo track but requires some additional map with even the processors or what have you, to the tune.
+
+Thus, it is a simple one-track radio without patch and can play arbitrary amounts of track with also in addition mode usage swappage.
+
+However, 3 tracks were provided. An A side and B side which are similar, wizarding themed, while the other is a dance music attempt of someone.
+
+Thus, you could use one live and one offline at a time to DJ just a little bit if one really were having the whole thing and limited to nothing but it.
+
+_Keybind_
+
+**Introduction**
+
+The keybind is a client server apparatus. It works self-similarly, with the same effect at client and server.
+
+To use the keybind see the example code below which shows how to set up the keybind to transmit a signal 1 deep.
+
+`import AIR;`
+
+`import KeybindX;`
+
+`import KeybindY;`
+
+`DROP AIR KeybindX POST;`
+
+`DROP IT INTERNAL KeybindY PRE;`
+
+`KeybindX = 3;`
+
+`if KeybindY => "Display" => Output3 > 72{`
+
+`|    KeybindY = "One,Two,Three";`
+
+`}`
+
+`KeybindX = 3;`
+
+This will, effectively, flash the keybind Y equal to X if input is equal to three, this which is our transmission.
+
+Then, we have the number on the second device now not the first, which allows to it slow down and clean up errors.
+
+Thus, in extension it allows for the transmission of up to an eight-signal across 300HZ by 14.5KHZ audio bandwidth.
+
+**Description**
+
+This is the major blockchain effect. When given appropriate tick-high information passing, it is hypothesized to carry signal to infinite iteration.
+
+This star of the show gives us the ability for all kinds of functionality including keybind, feature accumulation, and as I said probably blockchain.
+
+I have not hashed out the primary blockchain utilization code, this functionality of discrete-hash-based cryptography is merely purported function.
+
+Rather, I focused upon heritage and build of effects themselves rather than ulterior utilization of effects in the, albeit unsupported, code mass.
+
+That said, the code, if it was actualized, accepts input through Keybind. This wherein the depth of gem-collect utilization is given by control. 
+
+**TALK PAGE**
+
+Use keybind one with two! Client Input Pins = Server Output Pins. Self-similar wares! Carbon copy features of signal in excessive serial usage!
+
+If audio is sent from effect with high pin = 3, when received at audio endpoint, same effect, output = 3 (would it dirty blockchain)?
+
+Requires current revision of audio effect processing, might be unstable patch system with future audio engine constraints? Maybe dude.
+
+TO ACTIVATE CLOCK: Only pin 7 KEYBINDA AUDIO>AUDIOIN KEYBINDB, then you have about second square clock which arises due to natural 6db beat.
+
+Naively, chain goes maybe 10-20 deep to until the signal is distorted into having errors, and at least below 64 there is total signal destruction.
+
+_PRNG Generator_
+
+**Introduction**
+
+In, regards to, the sixteen-sided dice, and how indeed to use them! See the example code below for some usage instructions on how to roll number seven.
+
+This is, specifically, a routine which should try to roll the dice for approximately ten random cycles, and, can be repeated (mostly) to roll a number.
+
+The general idea here is we bring the Wind control high, then low, and it will randomize the functions Macro output at one of two of the internal racks.
+
+`D16.adg = "Wind";`
+
+`WAIT 250ms;`
+
+`D16.adg = "Wind";`
+
+`if D16.adg => "Morty Dice" => OUTPUT_7 > 72{`
+
+`|    print("jackpot");`
+
+`}`
+
+This protocol should result in a random number appearing each time the code is called. (The actual function call might be slightly different).
+
+**Description**
+
+This is the local bae's equivalent to elliptic curve cryptography, the stochastic dice or random engine, described herein as the D16 effect system.
+
+If the code is run to infinity, then assuming all things else equal and functional, it will produce every of the numbers to sixteen, almost always.
+
+As well the code generates numbers relatively quickly, 40HZ is the upper speed of swappage. Thus, if polled for specific number it goes low quickly.
+
+Of note this code uses some feedforward random engine to generate random spiking of the final engine, making the overall random function more robust.
+
+A purported attack upon this function is the phase time attack, where the time between phase is predicted by vurnerable network or analog loophole.
+
+**TALK PAGE**
+
+This includes the D16 plus also 2 others which are muddled in there somewhere which generate four numbers. The D16 of course gens sixteen.
+
+You will have to debug the effect with ableton to find the 2 other usages which I have never learned, but the D16 usage is as follows, right below.
+
+USAGE: bring "wind" high for some amount of time. Then poll MACRO_X (X = 1-16), one will be high. For example I think it reads MACRO_16 when it starts.
+
+IF BROKEN: swap interior D16 Dice Sixteen Side LFO one per one (all of them). This will solve the insufficiency of the dual appearance of number in effect.
+
+NOTES: This effect uses also some hidden interior engines which could be made availible as D4 and D8 with some chain polling swap otherwise they are 15HZ!
+
+_Remote Sampling Utility_
+
+**Introduction**
+
+The remote sampling utility adds crosstalk between tracks at drop points. To use, drop internal rack where there are no feedback point availible.
+
+FOR EXAMPLE: you might use the utility as following to add some crosstalk between points for example, to allow for a voice chat between tracks.
+
+`DROP AIR2 AUDIO3 POST;`
+
+`DROP IT HOLDER MIDI1 POST;`
+
+`DROP IT SQUEEZER MIDI2 POST;`
+
+`DROP IT TOUCHER AUDIO4 POST;`
+
+This will mix between the four tracks allowing for voice communication, unfortunately it is a little dangerous with degree of possible feedback!
+
+In addition, this effect is highly useful with revision tracker or keybind. This to form the connection between them, which otherwise is difficult!
+
+But again, there is the danger here of feedback when used actively. Once set up, however, there is no additional danger of feedback beyond its setup.
+
+**Description**
+
+These AIR effects add crosstalk. Thus, this can be great for mixing audio, especially voice, but also has the danger of feedback as it is routing audio.
+
+In addition, they can be used 1-2, where they provide a pre-post link between effects. This is very useful for communicating audio between other effects.
+
+They, indeed, mix between the tracks at the portion where they are dropped between the initial track as well. They have three total drop points per each.
+
+Always remember to watch for feedback regions! For example, should not drop internal at master/return, at least without first enabling "sends only" mode.
+
+**TALK PAGE**
+
+Use the remote sampling utility at XY drop point! Use only one pollen per effect chain.
+
+DANGER: Do not cross pollinate! Extreme danger of feedback if using more than one per track.
+
+Works with only compressor technology, be sure that you utilize the interior sub drop on advanced usage!
+
+Use to cross sample Keybind or also the revision tracker which also uses audio that can be transmitted.
+
+Sadly, this effect does not natively transmit map, only audio. Also, be sure you are not blowing speakers with it!
+
+EXAMPLE CHAT USE: Drop RSU AUDIO3, internal then, Drop to MIDI1 "IT Drop Point", Drop to MIDI2 "IT Drop Point 2", Drop to AUDIO4 "IT Drop Point 3".
+
+For Sub-Drop, drop unlabeled AER one to stealth sample. Tp kill signal drop AER two, also samples. For mute send or mix send drop compressor 2/3!
+
+_Revision Tracker_
+
+**Introduction**
+
+This effect tracks how many times the signal has passed through the effect. For example, with a 1-2-3 forward assembly each effect has unique output.
+
+See below for usage instructions upon how to set up the effect specifically with the remote sampling utility, in addition some query is seen within.
+
+`DROP JSON WEATHER Sodium Benzoate PRE`;
+
+`DROP AIR3 Sodium Benzoate POST;`
+
+`DROP IT WEED Sodium Benzoate 2 PRE;`
+
+`DROP AIR4 Sodium Benzoate 2 POST;`
+
+`DROP IT COFFEE Sodium Benzoate 3 PRE;`
+
+`if Sodium Benzoate.adg => "Macro 5" < 72{`
+
+`|    JSON WEATHER WIND 11;`
+
+`}`
+
+`if Sodium Benzoate.adg => "Macro 7" > 72{`
+
+`|    print(Sucessful Assembly!);`
+
+`}`
+
+This will assemble the effects with a 1-2-3 order of operations demonstrated by differential signal from each device.
+
+What we are after here is a high macro five and macro seven from the third effect, which would demonstrate assembly.
+
+As well we will have a unitary one from the first effect and a variable two from the second effect given good gain.
+
+**Description**
+
+This counts the number of the like effect. At least this will be when the effect is given serial (feedforward) audio communication between effects.
+
+As well this requires a starter signal. This is because the Q-resonation of the OSR filter cannot start unless there already is audio in the buffer.
+
+We might duplicate the effect twice, then give a starter signal. And just like that, almost magically we see the effect assemble into unique output.
+
+These effects assume minus seven decibels of gain between the effect, otherwise they do not assemble correctly, which is unaccounted for in the code.
+
+**TALK PAGE**
+
+This goes (tested to) 3 deep. Simply dupe effect to use on one computer (audio starter signal required). Will make freq-y loud sounds, mute after all.
+
+To get a clean, signal in repetition you actually need to apply -7dB of gain between one and two to make the nice clean signal that we expect.
+
+To reiterate you will need to make 3 of the effect by drop, dupe, or multiple computers, then connect the audio between the effect to assemble 1-2-3.
+
+NOTE: I am not sure if it works between computers as my computers don't have any audio card with input, but surely would require a high-fidelity link.
+
+This where the self-assembly effect reads an output 5 on effect dupe one, dirty output 6 on two, and clean output Eight and Seven on the third.
+
+There also is the possibility of assembling the effect with an RSU/RMT to join the effect instead of direct signal usage, mixing function of RSU.
+
+This isn't accounted for in the primary code so it could sometimes fail due to excessive gain between its self-assembly parts, which is unaccounted for.
+
+_Telephone Extension System_
+
+**Introduction**
+
+This effect allows access to sixty-three outputs from sixteen inputs. Really, we only give it two sets of inputs at a time.
+
+Wherein we give knob count equal to desired extension. Also, the effect has intrinsic capability of octal to decimal convert.
+
+See below for some example code on how to dial extension twenty-seven, as well below this some notes upon the code given right beneath.
+
+`Octal.adg => "Inpins1" = 1,2,3,4 && "Inpins2" = 1,2,3;`
+
+`if Octal.adg => "Display4" => 27 > 72{;`
+
+`|    DROP AIR5 AUDIO5 POST;`
+
+`|    DROP IT PHONECALL AUDIO6 POST;`
+
+`};`
+
+The idea of this code is that we will open a chat communication between Audio Track 5 and Audio Track 6 with Audio Track 5 as the master voice provider.
+
+However, we will do it only if the extension is dialed. In theory we could extend this code all the way to provide 63 different one-time use local calls.
+
+**Description**
+
+Octal uses retrograde addition logic. It doesn't use the classic ALU structure, but a skooma-addled structure. This lowers the global processing ratio.
+
+This effect is the most powerful by breadth (6bits) of all of the ALU-like device provided. However, a lower specification processor is often desired.
+
+In nature, it is going to be like a computer chip in the telephone extension system not the full extension system which would include some AIR component.
+
+Effect was co-opted in the personal computer as databasesoft showing its natural octal capacity, as well as it's active memory to hold sixty-three int.
+
+**TALK PAGE**
+
+This is a great one! It does not go all the way, to an overflow 64, but to the 63! To work the device, see above to convert between octal to decimal.
+
+WORKAGE INSTRUCTION; (Knobs Count) provide leading integer (8-sub-1, or octal tens digit). Follow with zeroes place digit. Look to appropriate display.
+
+When combined with additional assembly this can yield a telephone extension system where one call will be made with some amount of RSU being triggered.
+
+This uses a natural next digit zero instead of a preceding zero so it might be less useful for the purpose of education for not being perfect enough.
+
+Some effects were lost in creation of the overall directory, given my poor organizational habits I lost some amount of component requiring above code.
+
+Components were relatively trivial and superseded by the code system given which would allow for de novo creation of the link instead of pet linking.
+
+_Transistor_
+
+**Introduction**
+
+This is our equivalent of a transistor. It is found as the RAMBYTE within directory main, as well similar effects are the Southbridge.
+
+To use the transistor, see below for some example on how to use it for example to store a one and then poll the one for a print line.
+
+`RAMBYTE.adg = 1;`
+
+`if RAMBYTE.adg => 3 > 72{`
+
+`|    print("Un.");`
+
+`|    RAMBYTE.adg = 2;`
+
+`}`
+
+`if RAMBYTE.adg => 4 > 72{`
+
+`|    print("Resetting to zed.");`
+
+`|    RAMBYTE.adg = 1,2;`
+
+
+`}`
+
+As well as you can see in this sample, I use the valid increment remaining to trigger an end of cycle, a little like the reset in the main code.
+
+Of note in the main code modulo zero spaced for loops are used to de facto reset the portions of the byte code, all things right, allowing for multiuse.
+
+**Description**
+
+These transistors were mastered-in-design on their first try! The system was further refined into a very small transistor, only 20KB right on the money.
+
+They don't have a lot of breadth as bits. But they also have the quickest process latency of any of the effects, save the RSU/RMT. All in its place!
+
+Work commenced on this transistor product maybe 6months to a year ago. It still isn't complete, but much stride has been gained in its development.
+
+For example, all the basic assembly product exists to make the greater product. But still work remains to be done, for example the native 16 bit ALU.
+
+In addition, the code is scratchy, and assumes the ability to use the device group outside of its client soft, or transmit to swift from its client soft.
+
+**TALK PAGE**
+
+This described multiple of the total global effects.
+
+Call the transistor by macro knob one and two, could be by name.
+
+Poll the transistor at macro 7 = 0, macro 4 = 2, macro 3 = 1.
+
+You will have to open up the transistor to view the exact polling.
+
+The transistor can be used to process a single bit of information.
+
+Multiple transistors can be assembled into a markov chain with random.
+
+Use the transistor with the North Bridge or keybind to form network transmission between systems.
+
+For example the transistor reads single macro 3 high at either input high, and macro 4 high with 2 inputs.
+
+_B3 ULF Watch Timer_
+
+**Introduction**
+
+This is a clock or timer device clocked at around a single hertz. It outputs a relatively steady clock signal in the recent update of 6/11/2022.
+
+See below for some hypothetical code upon how exactly one might use the effect to generate an incrementation for the variable time given, one hour.
+
+`var a = 0`
+
+`B3.adg = 1;`
+
+`while a < 3600{`
+
+`|    lazy while B3.adg => "OutputXYZ" => Engine Clock < 72{`
+
+`|    |    WAIT 1s;`
+
+`|    |    if B3.adg => "OutputXYZ" => Engine Clock > 72{`
+
+`|    |    |    a += 1;`
+
+`|    |    {`
+
+`|    if a = 3599{`
+
+`|    |    print("Immediately Stopping.")`
+
+`|    }`
+
+`}`
+
+This clock would slowly drift in and out of phase, as it uses a one second wait and a non-integer second timing for the actual clock timer.
+
+As is the simple `B3.adg = 1;` would give us an audio ticker but the attempt is made perhaps to show how the watch debugger could maybe be used.
+
+**Description**
+
+This is the virtual device modelled after the B3 diamond-encrusted-watch. It includes, of course, the timer plus an engine clock like the original.
+
+As for its timekeeping pedigree there is some kerfuffle about skipped ticks, as well if using the engine clock, as above, then it is more unsteady.
+
+Plus, there is concern about the loop used for timing in code, it might require some touch up by the end user to get that code working for runtime.
+
+However, as for the actual device, it is a high-quality device that ticks well, produces realistic tick-tock audio as well as an internal clock debug.
+
+I have not released all of the timekeeping devices made, only this B3. The others were less advanced in gearing and such so I chose not to release them.
+
+**TALK PAGE**
+
+What a wonder! This utilizes some amount of feedback technology to exploit intrinsic rise fall of envelope follower. Simply JSON, EF, plus utility is used!
+
+To use at the ticking function just bring the winding high... To use more advanced access display then you have a pretty standard clock output from macro.
+
+Used as the primary ticker in the code with a special declaration at runtime to allow for the function to continue on FOREVER as there is no end in days.
+
+This where the effect triggers, function main, plus additional keybind dependent code runs also at the hour execution mark, plus there is additional timer.
+
+Use in combination with an output from the water sounds (amplify clock), to note also this makes a realistic step hi-lo pulse, out of the audio at least.
+
+I also forgot to mention there is an easter egg, an engine assembled a la the original B3 which is used at a debug output but not in the primary winding.
+
+_Audio Mixer For Voice_
+
+**Introduction**
+
+This effect is meant to give group chat to the local clients. To use it will require some dropping and such of the air to make the initial connection.
+
+See the mock code below upon how, for example, it could be used to provide some amount of client lobbying as well as private lobbying and master sample.
+
+`DROP AIR6 Ableton 4 "Tracks" CHAIN1 PRE;`
+
+`DROP IT GROUPCHAT AUDIO7;`
+
+`MASTERINPUT AUDIO7 IN;`
+
+This protocol should add the ability to talk to at least four internal spaces, which could be filled by a similar protocol but for CHAIN "XYZ".
+
+As well you will need master input tracks for the rest of the clients given, not very useful if you just go to the level of the example code given!
+
+If you were having problems, it likely will be due to not connecting the audio input, this can be remedied with a dropdown menu acquisition of input.
+
+**Description**
+
+This is where we try to make the server in client. We have taken a typical group chat assembly, and HORRIBLY INEFFIECENTLY put it all to run on 1 track.
+
+This of course because the ableton runs all the process on a single thread if given a single track, by design. So, we have one-upped the inefficiency.
+
+This is meant as a tongue in cheek gesture to greater social forces, which desire ever greater functionality of products in a capitalist primary effort.
+
+Thus, we have taken what could be function of entire system and put it all into just single effect! There are four of them, all be slightly different.
+
+**TALK PAGE**
+
+1. Drop single remote sample utility pre main chain. This connects you to up to 4 (or more) others as well as sends the voice to the master group out.
+
+2. (Optional) drop internal component "IT" to individual recording track. This allows to log the comms of an individual for whatever reason wanted.
+
+This is pretty easy to get wrong, however. It may lead to massive feedback appearing so make sure to get it right with just a single point drop!
+
+Four group chat are provided each of which will provide a master recording track of all users but not individual which is specified above.
+
+To note as far as I know ableton only provides a single recording track so you might have difficulty if you were using just a single live.
+
+_Applied Writer Utility_
+
+**Introduction**
+
+This Utility is meant to provide the initial bits for the keybind chain. It does a lot also, in the personal-computer power supply.
+
+See the example code below for how one may for example set an initial key of three for the blockchain. To note this code is spooky!
+
+`Byte.adg => "Video Edit 17" = "One,Two,Three";`
+
+`if Byte.adg => "Video Edit 17" => "Display" => Output3 > 72{`
+
+`|    KeybindZ.adg = "Three";`
+
+`}`
+
+By spooky, barker, there is the concern that perhaps this effect even would be granted an adults only/AO ESRB rating if it were given.
+
+That is to say that keep in mind that I am a human working as the best dorge I can and that I am not perfect so that there is some mat.
+
+This Is Generally Given, As, Cool and Good, also given that one is taking the effect in earnest as a Dorge effect it should be OK by some.
+
+**Description**
+
+The effect has some 15+ individual audio processors which are assembled into a mega-microcontroller which is used primary in the power supply.
+
+As well there is potential, beyond the usage to count the for loop, to use the effect as is to control some amount of lighting as was an original goal.
+
+This wherein the effect is modified to give a trigger-oscillation-gain-high and used to control outboard lighting as for some kind of juggalo4life rave.
+
+There is the possibility of controlling maybe a drink dispenser or other electric item with the byte output, but again this is modified capability here.
+
+**TALK PAGE**
+
+This effect is the most cursed out of all of them, that is to say I really put my all into it cursing this effect, which came joyously.
+
+As well I think the possibility of inter-effect communication cannot be diminished as valid, that is to say patching within a single effect.
+
+There are hundreds of total pins in this effect! However, they aren't all availible under the same root which is why this is the flash for single ALU.
+
+By this I mean that really the intended capability when used in the blockchain is using a single effect out of all to give the initial write to block.
+
+But like I said there is even the capacity to use the effect as a rudimentary microcontroller. As it is, I'm not really sure if effort was good or evil!
+
+_Zenfalls™ Sound Effect Lite_
+
+**Introduction**
+
+Zenfalls™, by Jake Dog. The premium relaxing audio solution! Choose Zenfalls™ to fill for all your audio psychological needs! A Jake Dog Product.
+
+This is the light edition of the Zenfalls™ effect. It generates soothing audio sounds. Generally, this effect is right on the border of realistic!
+
+To use, call as follows: `WaterSound.adg = 1;`, this will turn on the effect less breakage, forever. Unless it was already on, then it goes off!
+
+It is used in the main code to start the OSR's self-resonation in the duplication counter, which is also in the main directory of the git post.
+
+**Description**
+
+This was one of the first audio effect I ever made, almost a year ago. It is preserved in design but somewhat sadly the very initial effect is lost.
+
+Also known as Fifteenflow in development, this was originally conceived as the sounds for a virtual Pepsi machine, but was good enough to release as is!
+
+We enjoy drinking coffee and modifying our Zenfalls™ to duplicate, enhancing our audio surroundings with the magic of calming ambient cave relax track!
+
+Generally, this pretty quiet effect so feel free to increase the gain at output with a utility if you are running on small speakers or what have you.
+
+**TALK PAGE**
+
+This creates a sound effect typical of a cave or athletic club, variously soothing audio.
+
+To use bring Macro 1 high as desired sound level. Can also be used to soothe the emotions!
+
+USAGE NOTES IN CODE: This is used to start the revision audio cascade in the beginning of code.
+
+This is availible as Water Sound (one word) in the primary main directory of this corporation post.
