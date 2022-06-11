@@ -34,9 +34,19 @@ What we are after here is a high macro five and macro seven from the third effec
 
 As well we will have a unitary one from the first effect and a variable two from the second effect given good gain.
 
+**Description**
+
+This counts the number of the like effect. At least this will be when the effect is given serial (feedforward) audio communication between effects.
+
+As well this requires a starter signal. This is because the Q-resonation of the OSR filter cannot start unless there already is audio in the buffer.
+
+We might duplicate the effect twice, then give a starter signal. And just like that, almost magically we see the effect assemble into unique output.
+
+These effects assume minus seven decibels of gain between the effect, otherwise they do not assemble correctly, which is unaccounted for in the code.
+
 **TALK PAGE**
 
-This goes (tested to) 3 deep. Simply dupe effect to use on one computer (any audio starter signal required). Will make freq-y loud sounds, mute after all.
+This goes (tested to) 3 deep. Simply dupe effect to use on one computer (audio starter signal required). Will make freq-y loud sounds, mute after all.
 
 To get a clean, signal in repetition you actually need to apply -7dB of gain between one and two to make the nice clean signal that we expect.
 
