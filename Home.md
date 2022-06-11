@@ -28,6 +28,6 @@ This wiki where we talk about working on this effect system just for it.
 
 [Virtual Audio Bus Technology](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Audio-Bus-Technology)
 
-[Write Operation System](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Writer-Utility)
+[Write Operation System](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Write-Operation-System)
 
 [Zenfalls™ Lite](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Zenfalls%E2%84%A2-Lite)
