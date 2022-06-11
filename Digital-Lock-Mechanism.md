@@ -22,7 +22,17 @@ FOR EXAMPLE; we can see the usage of this effect to not trigger the disagreement
 
 In additional usage one could also use the keybind in order to allow for even remote control over the trading.
 
-If indeed, one participant readies early then that is what will trigger the disagreement macro parameter control.
+If indeed, one participant readies early, then that is what will trigger the disagreement macro parameter control.
+
+**Description**
+
+This effect was one of the first created! It is a door lock system or variously a trading system, some form of security locking system.
+
+In inclusion twenty of the locks were included with this effect, but they all require a device on. For example one is "Common Soul"...
+
+In theme this effect is heavily kajiht themed, to the point. It also is known that there is an old revision of the effect with aggression.
+
+This old revision was not provided as it disabled some of the intrinsic locking capability of the device and caused amethyst-induced aggression.
 
 **TALK PAGE**
 
