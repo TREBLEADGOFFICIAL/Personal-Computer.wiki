@@ -16,7 +16,7 @@ This wiki where we talk about working on this effect system just for it.
 
 [Pseudo-Random Number Generation](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/PRNG-Generator)
 
-[Remote Sampling Utility](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/RSU-RMT)
+[Remote Sampling Utility](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/RSU-and-RMT)
 
 [Revision Tracker](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Revision-Tracker)
 
