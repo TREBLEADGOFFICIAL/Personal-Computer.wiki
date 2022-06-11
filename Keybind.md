@@ -16,7 +16,7 @@ To use the keybind see the example code below which shows how to set up the keyb
 
 `DROP IT INTERNAL KeybindY PRE;`
 
-`KeybindX = 1,2,3;`
+`KeybindX = 3;`
 
 `if KeybindY => "Display" => Output3 > 72{`
 
@@ -24,7 +24,7 @@ To use the keybind see the example code below which shows how to set up the keyb
 
 `}`
 
-`KeybindX = 1,2,3;`
+`KeybindX = 3;`
 
 This will, effectively, flash the keybind Y equal to X if input is equal to three, this which is our transmission.
 
