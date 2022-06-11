@@ -24,4 +24,6 @@ This the wiki where we talk about working on this effect system for it.
 
 [ULF Timer Clock](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/ULF-Timer-Clock)
 
+[Virtual Locking Mechanism](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Virtual-Locking-Mechanism)
+
 [Zenfalls™ Lite](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Zenfalls%E2%84%A2-Lite)
