@@ -10,6 +10,18 @@ For example there might be controls: `TUNE Corpus XYZ 440.00` or `FILTERWIDTH Co
 
 In theory this can produce quite a few noises when given patching (challenge: make humanlike voice).
 
+**Description**
+
+This effect utilizes zero-additional-latency structuring to keep the overall latency below 128, that is to say it was parallel-arranged.
+
+In structure, it feeds corpuses into more corpuses, plus some amount of M4L modulation was added for musicality in the overall effect.
+
+The overall tone of the radio requires some notching out in our build. To note it is very difficult overall to patch this radio apparatus.
+
+To patch probably over two dozen corpus-tune-parameter need to be adjusted (and others). Thus, it is a high task to use beyond the demoed mode!
+
+Additionally, I do not know if my challenge is possible natively with just the effect. To make humanistic voice in the first place is very difficult!
+
 **TALK PAGE**
 
 There is no integer system within these effects. Load the effect into debug in order to change its song played, some work required.
