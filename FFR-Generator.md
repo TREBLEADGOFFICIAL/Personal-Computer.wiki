@@ -1,7 +1,5 @@
 # Feedforward Resonance Audio
 
-_devsticky_ Were you looking for "Revision Tracker"?
-
 **Introduction**
 
 These effects generate wondrous wizarding audio. Load the effect to play the demo track.
