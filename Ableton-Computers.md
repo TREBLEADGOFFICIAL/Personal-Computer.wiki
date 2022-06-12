@@ -450,7 +450,7 @@ Sadly, this effect does not natively transmit map, only audio. Also, be sure you
 
 EXAMPLE CHAT USE: Drop RSU AUDIO3, internal then, Drop to MIDI1 "IT Drop Point", Drop to MIDI2 "IT Drop Point 2", Drop to AUDIO4 "IT Drop Point 3".
 
-For Sub-Drop, drop unlabeled AER one to stealth sample. Tp kill signal drop AER two, also samples. For mute send or mix send drop compressor 2/3!
+For Sub-Drop, drop unlabeled AER one to stealth sample. To kill signal drop AER two, also samples. For mute send or mix send drop compressor 2/3!
 
 _Revision Tracker_
 
