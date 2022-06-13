@@ -921,7 +921,7 @@ Example code is below but may be relatively unkempt like the rest of the code, a
 
 `Fax Machine2.adg = 7;`
 
-`if FaxMachine2 => "Fax Output" => Macro 7 > 72{`
+`if FaxMachine2 => "Fax Output" => Macro 6 > 72{`
 
 `|    Fax Machine2 = 1,4;`
 
