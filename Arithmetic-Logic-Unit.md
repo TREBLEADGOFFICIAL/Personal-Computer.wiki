@@ -4,7 +4,7 @@
 
 The arithmetic logic unit counts numbers. It takes the count of the number of knobs that are high.
 
-FOR EXAMPLE: `ByteStaff.adg = 1,2,3;` returns a true if we then call `if ByteStaff.adg => "Display" => Output3 > 72`
+FOR EXAMPLE: `ByteStaff.adg = 1,2,3;` returns a true if we then call `if ByteStaff.adg => "Display" => Output3 > 72`.
 
 More advanced, we can use the byte staff to increment and count for a for loop triggered by the single microprocessor.
 
