@@ -807,11 +807,11 @@ _Food Item Requester_
 
 **Introduction**
 
-This effect can be used to send a signal from input back to the effect, like a local request or the like.
+This effect can be used to send a signal from input back to the effect, like a local request or the like for food, food is the main purpose.
 
 In intent this is a food order system or also can be used to demonstrate the principle of a local ping to self and how it can spam messages.
 
-See the below code for example on how one might use the effect with a control at MIDICC3. It will print the line as long as parameter is met.
+See the below code for example on how one might use the effect with a control at MIDI 3. It will print the line as long as parameter is met.
 
 `MIDICC3 = ChowMein.adg => "One";`
 
@@ -877,7 +877,7 @@ See directly below this for a link to the exact post of code in, regards to, the
 
 `Isothiocyanate.adg => "TargetScript" = "One,Two";`
 
-`if Isothiocyanate.adg => "TargetScript" => "Six" > 72{`
+`if Isothiocyanate.adg => "TargetScript" => "QuestC1" > 72{`
 
 `|    print("Garlick Mash Prescribed");`
 
