@@ -20,7 +20,7 @@ More advanced, we can use the similar split adder in incrementing and counting a
 
 `|    |    }`
 
-`|    |    if BytePC.adg => Display => Output6 > 72{`
+`|    |    if BytePC.adg => "Display" => Output6 > 72{`
 
 `|    |    |    BytePC.adg = "Seven";`
 
