@@ -6,7 +6,7 @@ _Arithmetic Logic Unit_
 
 The arithmetic logic unit counts numbers. It takes the count of the number of knobs that are at the high point.
 
-FOR EXAMPLE: `ByteStaff.adg = 1,2,3;` returns a true if we then call `if ByteStaff.adg => "Display" => Output3 > 72`
+FOR EXAMPLE: `ByteStaff.adg = 1,2,3;` returns a true if we then call `if ByteStaff.adg => "Display" => Output3 > 72`.
 
 More advanced, we can use the similar split adder in incrementing and counting a "for" loop triggered exclusively by device.
 
