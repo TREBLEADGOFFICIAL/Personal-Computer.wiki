@@ -18,7 +18,7 @@ More advanced, we can use the byte staff to increment and count for a for loop t
 
 `|    |    }`
 
-`|    |    if BytePC.adg => Display => Output6 > 72{`
+`|    |    if BytePC.adg => "Display" => Output6 > 72{`
 
 `|    |    |    BytePC.adg = "Seven";`
 
