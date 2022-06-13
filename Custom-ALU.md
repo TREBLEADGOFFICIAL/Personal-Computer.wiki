@@ -28,6 +28,8 @@ See the below example code for how this may be run, as well there is some more d
 
 `|    |    ByteInteger.adg = "Uno,Dos,Tres,Quatro,Cinco";`
 
+`|    }`
+
 `}`
 
 This, if we did indeed step through it, it increments at two places, to generate a double five every time.
