@@ -42,5 +42,6 @@ This wiki where we talk about working on the effect system is sure for it.
 
 [KICK9X9 Kick Synth](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/TD-909-Kick-Synth)
 
+[Byte Counter Apparatus](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Byte-Counter)
 
 **Full Encyclopedia Available** [Here is the link.](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Ableton-Computers)
