@@ -112,9 +112,9 @@ EXAMPLE CODE;
 
 `if RareDuope2.adg => "Display" => Output7 > 72{`
 
-    print("Expected Result.");
+`|    print("Expected Result.");`
 
-}`
+`}`
 
 As we can see if we could run it, it can think for itself, at least in some capacity.
 
