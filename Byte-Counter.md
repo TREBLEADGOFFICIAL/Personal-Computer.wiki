@@ -1,4 +1,4 @@
-# Byte Staff
+# Byte Counter
 
 **Introduction**
 This is the byte counter which can be set up in a few ways including:
