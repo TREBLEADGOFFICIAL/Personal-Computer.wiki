@@ -1076,6 +1076,7 @@ For example we can trigger a boolean count up to/for eight in the following code
 `|    }`
 
 `}`
+
 `ByteStaff.adg = 1,2,3,4,5,6,7,8;`
 
 **Description**
