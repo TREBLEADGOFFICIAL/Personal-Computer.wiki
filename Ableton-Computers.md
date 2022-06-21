@@ -1182,13 +1182,13 @@ This gives us interbyte addition when used as the byte though it is relatively u
 
 `if Duope.adg => "Display" => Output4 > 72{`
 
-`|    print("Internal double second bit equal four!");
+`|    print("Internal double second bit equal four!");`
 
-`|    Duope.adg = "0x010,00x010";
+`|    Duope.adg = "0x010,00x010";`
 
 `|    }`
 
-`|pack-import Duope D:\
+`|pack-import Duope D:\`
 
 `|Duope.adg = "0x100,00x001,00x010";`
 
