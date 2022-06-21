@@ -1214,15 +1214,15 @@ However, this breakage may not be seen at all and is only hypothesized within co
 
 `IntegerItem.adg = "One";`
 
-`if IntegerItem.adg => "Display" => Output1 > 72{
+`if IntegerItem.adg => "Display" => Output1 > 72{`
 
-`|    IntegerItem.adg = "Two,Three";
+`|    IntegerItem.adg = "Two,Three";`
 
-`|    if IntegerItem.adg => "Display" => Output3 > 72{
+`|    if IntegerItem.adg => "Display" => Output3 > 72{`
 
-`|    |    print("You are at count integer three.");
+`|    |    print("You are at count integer three.");`
 
-`|    }
+`|    }`
 
 `}`
 
