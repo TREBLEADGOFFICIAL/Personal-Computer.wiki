@@ -1089,3 +1089,626 @@ This device is refered to in the ALU Section as well. It needs a page on it's ow
 I am working on the wiki page and also posting this standalone as it is the core component used.
 
 Work is finished I am posting now to the wiki, this will also be availible under the readme of byte staff
+
+# Megaman AI
+
+**4Wag Keybind**
+
+This effect takes audio in from itself or another effect and generates a rough keybind.
+
+It skips some numbers on input (restoration) but does have every output technically there.
+
+NOT INPUT. NOT THE KEYBIND USED ELSEWHERE, this is the keybind that uses only one of them.
+
+`pack-import 4Wag Keybind C:\`
+
+`import AIR Drop Point System`
+
+`DROP IT AIR1 4Wag Keybind POST`
+
+`pack-import 4Wag Keybind D:\`
+
+`DROP IT AIR2 4Wag Keybind PRE`
+
+`C:\`
+
+`4Wag Keybind.adg = "1,2,3";`
+
+`D:\`
+
+`if 4Wag Keybind.adg => "Reese Ulti" => Output4 > 72{`
+
+`|    print("Keybind Function Three/Four is Working");`
+
+`}`
+
+`C:\`
+
+`4 Wag Keybind.adg = "1,2,3";`
+
+The idea here is that we have remote instances of live with hi-fi connection that pass bytes between.
+
+**GreenCube**
+
+Call green cube at up to eights, within a single instance to provide integer to numeral eight.
+
+This green cube is meant for locally storing a single variable like a minecraft door system.
+
+That implementation is not used ANYWHERE, so there is just the concern of how to use it.
+
+`pack-import GreenCube C:\`
+
+`Greencube.adg = 1;`
+
+`if GreenCube.adg => "Display" => Output8 < 72{`
+
+`|    |    if Greencube.adg => "Display" => Output7 > 72{`
+
+`|    |    |    print("final increment.");`
+
+`|    |    |    Greencube.adg = "Eight";`
+
+`|    |    }`
+
+`|    |    if Greencube.adg => "Display" => Output1 > 72{`
+
+`|    |    |    print("skipping to lucky integer numeral seven.")`
+
+`|    |    |    Greencube.adg = "One,Two,Three,Four,Five,Six,Seven";`
+
+`|    |    }`
+
+`|    }`
+
+`if GreenCube.adg => "Display" => Output8 > 72{`
+
+`|    |    Greencube.adg = "One,Two,Three,Four,Five,Six,Seven,Eight";`
+
+`|    }`
+
+It is rather tedious to demonstrate the individual integers in code, put your inc code below 1-7!
+
+**Duope**
+
+This is the binary system, very useful to generate double increment with two-two-one-two-three+four.
+
+As well we can use it to add between the binary and use both sides of the bit in this mini code system.
+
+This gives us interbyte addition when used as the byte though it is relatively unkempt and inefficient...
+
+`pack-import Duope C:\`
+
+`Duope.adg = "0x010,00x010";`
+
+`if Duope.adg => "Display" => Output4 > 72{`
+
+`|    print("Internal double second bit equal four!");
+
+`|    Duope.adg = "0x010,00x010";
+
+`|    }`
+
+`|pack-import Duope D:\
+
+`|Duope.adg = "0x100,00x001,00x010";`
+
+`|if Duope.adg => "Display" => Output7 > 72{`
+
+`|    print("Internal 3rd plus 2nd 1st equal seven!");`
+
+`|    Duope.adg = "0x100,00x001,00x010";`
+
+`}`
+
+As you can see it is easy to add a little bit of binary to your disk with this great amazeballs effect!
+
+**IntegerItem**
+
+This includes two of the effects so triggers a duplicate function call for conv error checking.
+
+In usage it is similar to usage as the others but polls two effects to confirm if it is true...
+
+However, this breakage may not be seen at all and is only hypothesized within context.
+
+`pack-import IntegerItem C:\`
+
+`IntegerItem.adg = "One";`
+
+`if IntegerItem.adg => "Display" => Output1 > 72{
+
+`|    IntegerItem.adg = "Two,Three";
+
+`|    if IntegerItem.adg => "Display" => Output3 > 72{
+
+`|    |    print("You are at count integer three.");
+
+`|    }
+
+`}`
+
+`if IntegerItem.adg => "Display" => Output3 > 72{`
+
+`|    IntegerItem.adg = "Four,Five,Six,Seven";`
+
+`|    if IntegerItem.adg => "Display" => Output7 > 72{`
+
+`|    |    print("You have counted to integer seven.");`
+
+`|    }`
+
+`}`
+
+`if IntegerItem.adg => "Display" => Output7 > 72{`
+
+`|    IntegerItem.adg = "One,Two,Three,Four,Five";`
+
+`|    print("Deescalating integer attempted.");`
+
+`}`
+
+`if IntegerItem.adg => "Display" => Output2 > 72{`
+
+`|    IntegerItem.adg = "Six,Seven";`
+
+`|    print("Making for disabling effect outputs.");`
+
+`}`
+
+This code is finicky because it will load two... This triggering a UNIQUE ID CONSTRAINT FAILED at load.
+
+**DoubleByte**
+
+Effect generates two bytes, and can like others be loaded on two drives, double bilateral focus assist.
+
+Like the others it is provided as a live pack so it is just like the others in that regard but is also bigger.
+
+This is an attempt to get double power byte in one byte but only the spanish byte works entirely sadly.
+
+`pack-import DoubleByte C:\`
+
+`DoubleByte.adg => "Inpins1" = "One,Two,Three";`
+
+`if DoubleByte.adg => "Display0" => Output3 > 72{`
+
+`|    DoubleByte.adg => "Inpins1" = "One,Two,Three";`
+
+`|    print("Counting to five in spanish due to being at three");`
+
+`|    DoubleByte.adg => "Inpins2" = "Uno,Dos,Tres,Quatro,Cinco";`
+
+`}`
+
+`if DoubleByte.adg => "Display" => Output5 > 72{`
+
+`|    DoubleByte.adg => "Inpins2" = "Uno,Dos,Tres,Quatro,Cinco";`
+
+`|    print("De-escalating from spanish count numberal int five");`
+
+`}`
+
+This is the last of all of the effects, so we will see if this can be modified for more use in future!
+
+# 4Wag Keybind
+
+**Pack Usage**
+
+Pack may be used as an import/apt-get, in order for this to work to pass numbers do the following.
+
+Requires the folders to be there already as live cannot extract to a folder that does not exist already.
+
+To make folders use a file manager like Windows Explorer, 7-Zip File Manager, or Al-Zip Professional.
+
+`pack-import 4Wag Keybind C:\Keybind-1`
+
+`import AIRDROPSYS`
+
+`DROP AIRDROPSYS 4Wag Keybind POST;`
+
+`pack-import 4Wag Keybind C:\Keybind0`
+
+`REWIRE DROP IT AIRDROP1 4Wag Keybind PRE;`
+
+`C:\Keybind-1`
+
+`if 4Wag Keybind.adg => "Display" => Output1 > 72 && 1 > 72{`
+
+`|    4Wag Keybind.adg = "One";`
+
+`}`
+
+`if 4Wag Keybind.adg => "Display" => Output1 > 72 && 2 > 72{
+
+`|    4Wag Keybind.adg = "Two";`
+
+`}`
+
+`C:\Keybind0`
+
+`MIDICC3 = 4Wag Keybind.adg => "4Wag Keybind" => "One";`
+
+`MIDICC4 = 4Wag Keybind.adg => "4Wag Keybind" => "Two";`
+
+`if 4Wag Keybind.adg => "Display" => Output2 > 72{`
+
+`|    C:\Keybind-1;`
+
+`|    if 4Wag Keybind.adg => "4Wag Keybind" => 1 > 72{`
+
+`|    |    4Wag Keybind.adg = "One";`
+
+`|    }`
+
+`|    if 4WagKeybind.adg => "4Wag Keybind" => 2 > 72{`
+
+`|    |    4Wag Keybind.adg = "Two";`
+
+`|    }`
+
+`|    if 4WagKeybind.adg => "4Wag Keybind" => 1 > 72 && 2 > 72{`
+
+`|    |    print("nonexpected usage!!!");`
+
+`|    }`
+
+`|    C:\Keybind0`
+
+`|    4Wag Keybind.adg = "Two";`
+
+`}`
+
+Our example code tries to set up a one time usage bit communication between the two keybind sys.
+
+Thus, this code would run every time on a different drive system or virtual machine per key click.
+
+# IntegerItem
+
+**How to use**
+
+To use integer item, you will trigger some code to run at the for loop in this implementation.
+
+See below for the code mass required in theory (hypothetically) to make the thing increment.
+
+As well we will change some variables of the effect to denote where the code would run.
+
+`pack-import IntegerItem C:\IntegerItem`
+
+`while IntegerItem.adg => "Display" => Output8 < 72{`
+
+`|    if IntegerItem.adg => "Display" => Output7 > 72{`
+
+`|    |    IntegerItem.adg = "Eight";`
+
+`|    |    Reverb.adv => "DecayTime" = "400ms"`
+
+`|    }`
+
+`|    if IntegerItem.adg => "Display" => Output6 > 72{`
+
+`|    |    IntegerItem.adg = "Seven";`
+
+`|    |    Delay.adv => "FilterWidth" = "6.00Q"`
+
+`|    |}`
+
+
+`|    if IntegerItem.adg => "Display" => Output5 > 72{`
+
+`|    |    IntegerItem.adg = "Six";`
+
+`|    |    Reverb.adv => "Predelay" = "5.00ms"`
+
+`|    |}`
+
+`|    if IntegerItem.adg = "Display" => Output4 > 72{`
+
+`|    |    IntegerItem.adg = "Five";`
+
+`|    |    Reverb.adv => "Predelay" = "2.50ms";`
+
+`|    |}`
+
+`|    if IntegerItem.adg => "Display" => Output3 > 72{`
+
+`|    |    IntegerItem.adg = "Four";`
+
+`|    |    Delay.adv => "FilterWidth" = "3.14Q";`
+
+`|    |}`
+
+`|    if IntegerItem.adg => "Display" => Output2 > 72{`
+
+`|    |    IntegerItem.adg = "Three";`
+
+`|    |    Reverb.adv => "DecayTime" = "600ms";`
+
+`|    }`
+
+`|    if IntegerItem.adg => "Display" => Output1 > 72{`
+
+`|    |    IntegerItem.adg = "Two";`
+
+`|    |    Reverb.adv => "DecayTime" = "800ms";`
+
+`|    }`
+
+`|    if IntegerItem.adg => "Display" => Output1 < 72 && Output2 < 72{`
+
+`|    |    if IntegerItem.adg => "Display" => Output3 < 72 && Output4 < 72{`
+
+`|    |    |    if IntegerItem.adg => "Display" => Output5 < 72 && Output6 < 72{`
+
+`|    |    |    |    if IntegerItem.adg => "Display" => Output7 < 72 && Output8 < 72{`
+
+`|    |    |    |    |    IntegerItem.adg = "One";`
+
+`|    |    |    |    |    Delay.adv => "FilterWidth" = "2.00Q";`
+
+`|    |    |    |    }`
+
+`|    |    |    }`
+
+`|    |    }`
+
+`|    }`
+
+`}`
+
+What this should do in theory is increment to eight (a single time) and then stay at the eight.
+
+This denotes the code has been used, which is the one time usage profile this effect can achieve.
+
+# Duplication Demo
+
+**Dupe Description**
+
+This demonstrates self-assembly and is a crucial component of our duope, the revision tracker.
+
+See below for how to demonstrate the initial signaling of the effect and how to assemble it!
+
+`pack-import Duping Demo C:\Duping Demo`
+
+`DUPLICATE Dupe Me && DROP Dupe Me Drop Here;`
+
+`DUPLICATE => "Drop Here" => Dupe Me && DROP Dupe Me Drop Here2;`
+
+`Duping Demo.adg = "Starter";`
+
+`if Duping Demo.adg => "Drop Here2" => "Dupe Me" => "Macro 5" > 72 && "Macro 7" > 72{`
+
+`|    print("third effect assembled.");`
+
+`}`
+
+`RENAME Duping Demo = Duping Demo2;`
+
+`import AIRDROPSYS2`
+
+`DROP AIRDROPSYS2 => "Duping Demo2" => "Drop Here2" => "Dupe Me" PRE;`
+
+`pack-import Duping Demo C:\Duping Demo2`
+
+`C:\Duping Demo`
+
+`REWIRE DROP IT AIRDROP2 => C:\Duping Demo2 => "Duping Demo" => "Dupe Me" POST;`
+
+`C:\Duping Demo2`
+
+`if Duping Demo.adg => "Dupe Me" => "Macro 5" > 72 && "Macro 7" > 72{`
+
+`|    print("rewire success!");`
+
+`}`
+
+What this tried to do is assemble the effect to three then check it with the same effect (unscientific).
+
+What we could use this for is tracking revisions and some slight change to the code allows us 4 depth.
+
+# Master Key
+
+**Usage Instruction**
+
+This key is meant to be used with its own self as a master key, plus on input activate the junior key.
+
+Also known as the master's keybind this is the primary effect used as the updated key which can...
+
+Of course, without triple usage, the basement key can also open the basement locked areas.
+
+`import Master Key 1`
+
+`import Master Key 2`
+
+`pack-import 4Wag Keybind C\:Team Rocket\KeyTwo`
+
+`pack-import 4Wag Keybind C:\Team Rocket\KeyOne`
+
+`import AIR 23`
+
+`import AIRDROPS`
+
+`import AIRSYSTEM`
+
+`DROP IT AIRSYS3 4Wag Keybind PRE;`
+
+`DROP 23 IT PRINCECD 4Wag Keybind PRE;`
+
+`Master Key 1`
+
+`DROP 23 IT QUEENCD Master Key POST;`
+
+`DROP IT AIRDROPS Master Key PRE;`
+
+`Master Key 2`
+
+`DROP IT 2AIRDROP Master Key POST;`
+
+`C:\TeamRocket\KeyTwo`
+
+`DROP IT AIRSYS1 4Wag Keybind POST;`
+
+`4Wag Keybind.adg = "One";`
+
+`Master Key 1`
+
+`Master Key.adg = "One";`
+
+`C:\Team Rocket\KeyOne`
+
+`if 4Wag Keybind => "Display" => "Output2" > 72{`
+
+`|    print("logged on successfully");`
+
+`}`
+
+What this tries to do is send the basement door the signal from both the basement key and master.
+
+This way if one goes dark the door stays open with just a single device still loaded or whatever have it.
+
+# Master Key 2
+
+**Vulnerability Description**
+
+This vulnerability in the system exists with the user having the items of, in the following statement.
+
+Keybind, Master Key, 4Wag Keybind all these together generate the applied correct application of it.
+
+Thus, in a small format USB format the assembly would put three separate USB device in serial order.
+
+`import AIR 11`
+
+`import AIR 10`
+
+`import Master Key`
+
+`import Keybind`
+
+`pack-import 4Wag Keybind C:\Users\Public\4Wag`
+
+`Master Key`
+
+`DROP AIR11 ITEM1 Master Key PRE;`
+
+`DROP AIR10 ITEM1 Master Key POST;`
+
+`Keybind`
+
+`DROP AIR11 ITEM2 Keybind POST;`
+
+`C:\Users\Public\4Wag`
+
+`DROP AIR10 ITEM2 4Wag Keybind PRE;`
+
+`Keybind.adg = "Three";`
+
+`if 4Wag Keybind => "Display" => Output2 > 72{`
+
+`|    print("action successful!");`
+
+`}`
+
+This is the usage of the puzzle with the item obtained of the original key, master key, basement key.
+
+This generates the correct signal for a door requiring the usage of two basement keys serially.
+
+# New Keys
+
+**Usage Directions**
+
+These keys may be used in triple parallel usage to activate the master key signal detection channel.
+
+As well they may be used to activate the basement door on a different door channel than the first.
+
+This wherein only one of the clients is able to activate the basement door but triple signal = master.
+
+`pack-import Basement Key C:\BasementKey1`
+
+`pack-import Basement Key C:\BasementKey2`
+
+`C:\BasementKey1`
+
+`import Grunt Key`
+
+`import Magma Key`
+
+`import Master Key`
+
+`import Old Key`
+
+`import AIR9`
+
+`import AIR8`
+
+`import AIR7`
+
+`import AIR6`
+
+`import AIR5`
+
+`MIDICC1 => "Old Key" => "Two";`
+
+`MIDICC3 => "Grunt Key" = "One";`
+
+`MIDICC14 => "Magma Key" = "One";`
+
+`MIDICC23 => "Master Key" = "Two";`
+
+`MIDICC25 => "Master Key" = "Five";`
+
+`MIDICC64 => "Basement Key" = "One";`
+
+`DROP AIR8 Master Key POST;`
+
+`DROP AIR6 Master Key POST;`
+
+`DROP AIR9 Master Key PRE;`
+
+`DROP AIR7 Master Key PRE;`
+
+`DROP AIR7 ITEM1 Old Key POST;`
+
+`DROP AIR9 ITEM1 Grunt Key POST;`
+
+`DROP AIR9 ITEM2 Magma Key POST;`
+
+`DROP AIR9 ITEM3 4Wag Keybind POST;`
+
+`DROP AIR5 4Wag Keybind POST;`
+
+`if Master Key.adg => "Display" => Output1 > 72{`
+
+`|    print("door opened via triple.");`
+
+`}`
+
+`C:\BasementKey2`
+
+`import Master Key`
+
+`REWIRE DROP AIR5 ITEM1 4Wag Keybind PRE;`
+
+`REWIRE DROP AIR6 Master Key PRE;`
+
+`REWIRE DROP AIR8 ITEM3 4Wag Keybind PRE;`
+
+`if Master Key.adg => "Display" => Output2 > 72{`
+
+`|    print("master door opened.");`
+
+`}`
+
+`if Master Key.adg => "Display" => Output5 > 72{`
+
+`|    print("food ordered by admin.");`
+
+`}`
+
+`if 4Wag Keybind.adg => "Display" => Output2 > 72{`
+
+`|    print("basement door opened.");`
+
+`}`
+
+What this accomplishes is a lot. All three clients together can send a signal to print opened by triple.
+
+Also, there is the capacity at one of the knobs for the master to send a food order at the control 24.
+
+Basement key can open it. Whoever has the old key can also open the basement door with input two.
