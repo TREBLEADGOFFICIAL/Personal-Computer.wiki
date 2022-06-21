@@ -785,6 +785,8 @@ To use, call as follows: `WaterSound.adg = 1;`, this will turn on the effect les
 
 It is used in the main code to start the OSR's self-resonation in the duplication counter, which is also in the main directory of the git post.
 
+`WaterSounds.adg = "Wind";`
+
 **Description**
 
 This was one of the first audio effect I ever made, almost a year ago. It is preserved in design but somewhat sadly the very initial effect is lost.
@@ -994,6 +996,7 @@ By querying four instead of the other one to five, our sequencer allows for an e
 As well, infinite play is accessible from `KICK9X9 = 5,7;` but, in reference to, the quality of music it requires quite some work to say the least!
 
 **TALK PAGE**
+
 I forgot mentioning this effect uses a tick low system at Macro 4. Thus, we can nullify examples offs, by simply changing '5,7' as-eithers-unitary (1).
 
 Quality of music played is low, but the quality of kick is high, so it is provided as a kick drum primary purpose with the sequence function given also.
@@ -1005,6 +1008,7 @@ This requires additional work on comparators to generate a phase-based comparato
 _Byte Counter_
 
 **Introduction**
+
 This is the byte counter which can be set up in a few ways including:
 
 1. Watch Counter - 2. Arithmetic Logic Unit - 3. Keybind Across Audio
