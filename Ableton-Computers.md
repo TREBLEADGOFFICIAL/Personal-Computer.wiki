@@ -1076,7 +1076,7 @@ For example we can trigger a boolean count up to/for eight in the following code
 
 **Description**
 
-What this basically acomplishes is a rapid output eight with suffiecent code, where the sub code will run very quickly run below the count going high in some iterations, or also could pause to run code in more basic swift.
+What this basically accomplishes is a rapid output eight with sufficient code, where the sub code will run very quickly run below the count going high in some iterations, or also could pause to run code in more basic swift.
 
 This is required as this will increment as fast as possible then trigger a device zero. As well you can run the code inside as it should run on its own loop if you put a func there like main so it will run then as it does!
 
@@ -1084,13 +1084,13 @@ This device is a 3 bit ALU that has an 8 by 8 breadth. Thus it is the byte proce
 
 **TALK PAGE**
 
-This device is refered to in the ALU Section as well. It needs a page on it's own!
+This device is referred to in the ALU Section as well. It needs a page on it's own!
 
 I am working on the wiki page and also posting this standalone as it is the core component used.
 
 Work is finished I am posting now to the wiki, this will also be availible under the readme of byte staff
 
-# Megaman AI
+_Megaman AI_
 
 **4Wag Keybind**
 
@@ -1288,7 +1288,7 @@ This is an attempt to get double power byte in one byte but only the spanish byt
 
 This is the last of all of the effects, so we will see if this can be modified for more use in future!
 
-# 4Wag Keybind
+_4Wag Keybind_
 
 **Pack Usage**
 
@@ -1360,7 +1360,7 @@ Our example code tries to set up a one time usage bit communication between the 
 
 Thus, this code would run every time on a different drive system or virtual machine per key click.
 
-# IntegerItem
+_IntegerItem_
 
 **How to use**
 
@@ -1457,7 +1457,7 @@ What this should do in theory is increment to eight (a single time) and then sta
 
 This denotes the code has been used, which is the one time usage profile this effect can achieve.
 
-# Duplication Demo
+_Duplication Demo_
 
 **Dupe Description**
 
@@ -1503,7 +1503,7 @@ What this tried to do is assemble the effect to three then check it with the sam
 
 What we could use this for is tracking revisions and some slight change to the code allows us 4 depth.
 
-# Master Key
+_Master Key_
 
 **Usage Instruction**
 
@@ -1563,7 +1563,7 @@ What this tries to do is send the basement door the signal from both the basemen
 
 This way if one goes dark the door stays open with just a single device still loaded or whatever have it.
 
-# Master Key 2
+_Master Key 2_
 
 **Vulnerability Description**
 
@@ -1609,7 +1609,7 @@ This is the usage of the puzzle with the item obtained of the original key, mast
 
 This generates the correct signal for a door requiring the usage of two basement keys serially.
 
-# New Keys
+_New Keys_
 
 **Usage Directions**
 
