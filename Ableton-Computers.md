@@ -1316,7 +1316,7 @@ To make folders use a file manager like Windows Explorer, 7-Zip File Manager, or
 
 `}`
 
-`if 4Wag Keybind.adg => "Display" => Output1 > 72 && 2 > 72{
+`if 4Wag Keybind.adg => "Display" => Output1 > 72 && 2 > 72{`
 
 `|    4Wag Keybind.adg = "Two";`
 
