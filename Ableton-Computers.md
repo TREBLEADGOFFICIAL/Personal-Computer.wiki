@@ -1604,7 +1604,7 @@ Thus, in a small format USB format the assembly would put three separate USB dev
 
 `Keybind.adg = "Three";`
 
-`if 4Wag Keybind => "Display" => Output2 > 72{`
+`if 4Wag Keybind => "Display" => Output4 > 72{`
 
 `|    print("action successful!");`
 
