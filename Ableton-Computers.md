@@ -1717,3 +1717,123 @@ What this accomplishes is a lot. All three clients together can send a signal to
 Also, there is the capacity at one of the knobs for the master to send a food order at the control 24.
 
 Basement key can open it. Whoever has the old key can also open the basement door with input two.
+
+# 96K Demo Wiki
+
+**Description**
+
+Wow, this effect takes like a thread Ripper/i9 latest gen plus probably 64GB ram, not tested!
+
+See below for a description and some example code for how this maybe could be run.
+
+What it attempts to accomplish by default is a redundant system but can be used dually.
+
+`pack-import Basement Key C:\DomainServices\`
+
+`import Old Key`
+
+`import Master Key`
+
+`import 96K Demo`
+
+`import 96K Demo C:\DomainServices\`
+
+`import Magma Key`
+
+`import Grunt Key`
+
+`import AIR (100)`
+
+`import AIR (11)`
+
+`import AIR (77)`
+
+`import AIR (14)`
+
+`import AIR (15)`
+
+`DROP Internal1 96K Demo PRE;`
+
+`DROP AIR (100) AIR (11) PRE;`
+
+`DROP AIRDROPS1 Grunt Key POST;`
+
+`DROP AIRDROPS2 Magma Key POST;`
+
+`DROP AIRDROPS3 4Wag Keybind POST;`
+
+`DROP Lucky 7 96K Demo PRE;`
+
+`DROP Kirtner 96K Demo POST;`
+
+`C:\`
+
+`DROP Magic 8 96K Demo POST;`
+
+`DROP Kirsten Old Key PRE;`
+
+`DROP Red Wine Old Key POST;`
+
+`DROP Hooch Master Key PRE;`
+
+`UNMAP "Ghost Image" = "1","2","3","4","5","6","7","8"`
+
+`C:\DomainServices`
+
+`UNMAP "Ghost Image" = "1","2","3","4","5","6","7","8"`
+
+`C:\DomainServices`
+
+`Magma Key.adg = "Three";`
+
+`Grunt Key.adg = "Three";`
+
+`C:\DomainServices`
+
+`4Wag Keybind.adg = "Three";`
+
+`C:\`
+
+`if 96K Demo => "Chain1" => "Audio Effect Rack" => "Macro 3" > 72{`
+
+`|    C:\DomainServices`
+
+`|    Magma Key.adg = "Three";`
+
+`|    Grunt Key.adg = "Three";`
+
+`|    4Wag Keybind.adg = "Three";`
+
+`|    C:\`
+
+`|    96K Demo => "Ghost Image" = "Three";`
+
+`}`
+
+`if Old Key => "DisplayMain" = "Output3" > 72{`
+
+`|    96K Demo => "Ghost Image" = "Three";`
+
+`|    Old Key.adg = "Three";`
+
+`|    print("Signal Three Passed to Old Key Often, At Least Once!");`
+
+`}`
+
+`MAP 96K Demo => "Ghost Image" 1 = "1" && 2 = "2" && 3 = "3" && 4 = "4";`
+
+`MAP 96K Demo => "Ghost Image" 5 = "5" && 6 = "6" && 7 = "7" && 8 = "8";`
+
+`C:\DomainServices`
+
+`MAP 96K Demo => "Ghost Image" 1 = "1" && 2 = "2" && 3 = "3" && 4 = "4";`
+
+`MAP 96K Demo => "Ghost Image" 5 = "5" && 6 = "6" && 7 = "7" && 8 = "8";`
+
+`C:\`
+
+`Old Key.adg = "Three";`
+
+This tries to pass the signal between the three effects dependent on their chain activation.
+
+It also tries to use the triple activation plus a dependent activation upon that triple activation.
