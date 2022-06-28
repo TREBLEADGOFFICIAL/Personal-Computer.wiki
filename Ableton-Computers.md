@@ -1718,7 +1718,7 @@ Also, there is the capacity at one of the knobs for the master to send a food or
 
 Basement key can open it. Whoever has the old key can also open the basement door with input two.
 
-# 96K Demo Wiki
+_96K Demo_
 
 **Description**
 
