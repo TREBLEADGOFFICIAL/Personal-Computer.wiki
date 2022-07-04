@@ -216,9 +216,7 @@ FOR EXAMPLE; we can see the usage of this effect to not trigger the disagreement
 
 `No Crime.adg = "Angeline";`
 
-`No Crime.adg = "Madran2";`
-
-`No Crime.adg = "Corpulus";`
+`No Crime.adg = "Madran2" && "Corpulus";`
 
 `if No Crime.adg => "Kajiht Trade" => Agree > 72{`
 
