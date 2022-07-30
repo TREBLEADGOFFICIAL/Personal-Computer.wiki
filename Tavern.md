@@ -14,7 +14,7 @@ This is the wiki for the tavern which can be assembled with some effects.
 
 `|    var c = 1;`
 
-`|    if Sucrose5.adg => Macro7 > 72{`
+`|    if Sucrose5.adg => Macro 7 > 72{`
 
 `|    |    Sucrose5.adg = 1;`
 
