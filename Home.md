@@ -44,4 +44,8 @@ This wiki where we talk about working on the effect system is sure for it.
 
 [Byte Counter Apparatus](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Byte-Counter)
 
+[Chat Bot/Chat Script](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Tavern)
+
+[Slow Mod for Chat Bot](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Wintumber-Frostivius-Tavern-Tie-In)
+
 **Full Encyclopedia Available** [Here is the link.](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Ableton-Computers)
