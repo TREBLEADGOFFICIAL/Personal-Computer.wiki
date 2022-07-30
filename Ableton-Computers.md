@@ -2078,7 +2078,7 @@ As well they can't just trigger it without triggering it for a real long time un
 
 Anyways this uses a runtime variable to modify the seconds timing of the running inf or very large loop.
 
-# Chat Bot
+__Chat Bot__
 
 **Description**
 
