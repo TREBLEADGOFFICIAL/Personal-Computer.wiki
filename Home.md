@@ -48,4 +48,6 @@ This wiki where we talk about working on the effect system is sure for it.
 
 [Slow Mod for Chat Bot](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Wintumber-Frostivius-Tavern-Tie-In)
 
+[Extended Chat Bot](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Chat-Bot-(Extended))
+
 **Full Encyclopedia Available** [Here is the link.](https://github.com/TREBLEADGOFFICIAL/Personal-Computer/wiki/Ableton-Computers)
