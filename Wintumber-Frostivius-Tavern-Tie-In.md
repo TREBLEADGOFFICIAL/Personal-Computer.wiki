@@ -106,7 +106,7 @@ As well they can't just trigger it without triggering it for a real long time un
 
 `else if 1 => "Display" => "Output4" < 72{`
 
-`|    C:\GnomeraganAllegiancec`;`
+`|    C:\GnomeraganAllegiance'c';`
 
 `|    "1111S" = "11S";`
 
