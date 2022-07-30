@@ -1835,3 +1835,245 @@ What it attempts to accomplish by default is a redundant system but can be used 
 This tries to pass the signal between the three effects dependent on their chain activation.
 
 It also tries to use the triple activation plus a dependent activation upon that triple activation.
+
+__Tavern__
+
+**Description**
+
+This is the wiki for the tavern which can be assembled with some effects.
+
+`var c = 1;`
+
+`var 3 == MIDICC3 = 1 && MIDICC4 = 2 && MIDICC5 = 3 && MIDICC6 = 4;`
+
+`local var C:\GnomeraganAllegiance1 = C:\GnomeraganAllegiance'c+=1'`
+
+`var x = 1;`
+
+`var a = 1;`
+
+`var b = |3|;`
+
+`pack-import Keybind2 |C:\GnomeraganAllegiance1|`
+
+`PREFERENCES`
+
+`SAMPLERATE 96000KHZ`
+
+`EXIT PREFERENCES`
+
+`TOGGLE REC 4 AUDIO`
+
+`REC 4 AUDIO 1;`
+
+`KeybindA.adg = 1 && WAIT 10S;`
+
+`KeybindA.adg = 1,2,|a'<2'| && WAIT 10S;`
+
+`KeybindA.adg = 2,3 && WAIT 10S;`
+
+`KeybindA.adg = 3,4 && WAIT 10S;`
+
+`KeybindA.adg = 4,5|b'<5'| && WAIT 10S;`
+
+`KeybindA.adg = 5,6 && WAIT 10S;`
+
+`KeybindA.adg = 6,7 && WAIT 10S;`
+
+`KeybindA.adg = 7,8 && WAIT 10S;`
+
+`KeybindA.adg = 8;`
+
+`GLOBAL STOP`
+
+`DROP 4-AUDIO 00XY 3 AUDIO 1`
+
+`PLAY 1 3 AUDIO`
+
+`for 1 in x{`
+
+`|    if KeybindA.adg => "Display" => "Output1" > 72{`
+
+`|    |    print("Welcome to the tavern.");`
+
+`|    |    WAIT |11S|;`
+
+`|    }`
+
+`|    if KeybindA.adg => "Display" => "Output2" > 72{`
+
+`|    |    print("What kind of drink?");`
+
+`|    |    WAIT |11S|;`
+
+`|    }`
+
+`|    if KeybindA.adg => "Display" => "Output3" > 72{`
+
+`|    |    print("Food is availible.");`
+
+`|    |    WAIT |11S|;`
+
+`|    }`
+
+`|    if KeybindA.adg => "Display" => "Output4" > 72{`
+
+`|    |    print("Lodge in the cabin.");`
+
+`|    |    WAIT |11S|;`
+
+`|    }`
+
+`|    if KeybindA.adg => "Display" => "Output5" > 72{`
+
+`|    |    print("Do you take any pipe?");`
+
+`|    |    WAIT |11S|;`
+
+`|    }`
+
+`|    if KeybindA.adg => "Display" => "Output6" > 72{`
+
+`|    |    print("Lo, there is the drink.");`
+
+`|    |    WAIT |11S|;`
+
+`|    }`
+
+`|    if KeybindA.adg => "Display" => "Output7" > 72{`
+
+`|    |    print("Enter the tavern again!");`
+
+`|    |    WAIT |11S|;`
+
+`|    }`
+
+`|    if KeybindA.adg => "Display" => "Output8" > 72{`
+
+`|    |    print("Have some more bread!");`
+
+`|    |    WAIT |11S|;`
+
+`|    }`
+
+`}`
+
+Run this once per time expected of the ai scripting. It will script a single time played of the lines of text one after the other.
+
+__Frostivius__
+
+**Description**
+
+Got to have christmas! This is the main effect for triggering christmas when a midi knob at blizzard hq is brought high.
+
+As well they can't just trigger it without triggering it for a real long time unless they glitch it with less than 100s 4 input.
+
+`var d = 0 && MIDICC7 == d = 1;`
+
+`pack-import Digital Canyon Echo C:\Iron_Forge`
+
+`C:\GnomeraganAllegiance'c';`
+
+`C:\Iron_Forge Digital Canyon Echo.als DUPLICATE Digital Canyon Echo && DUPLICATE Digital Canyon Echo && DUPLICATE Digital Canyon Echo && DUPLICATE Digital Canyon Echo && DUPLICATE Digital Canyon Echo && DUPLICATE Digital Canyon Echo && RENAME DUPLICATE_BUFFER 6 1;`
+
+`if d = 1;`
+
+`|    Digital Canyon Echo => "Judy's Recorder" = 4 && WAIT 100S && Judy's Recorder.adg = "Four";`
+
+`}`
+
+`if 1 => "Display" => "Output4" > 72{`
+
+`|    C:\GnomeraganAllegiance'c';`
+
+`|    "11S" = "1111S";`
+
+`|    C:\GnomeraganAllegiance'c';`
+
+`|    import AIR121`
+
+`|    DROP DPS1 KeybindA POST;`
+
+`|    pack-import Keybind2 C:\GnomeraganAllegiance'c''c'`
+
+`|    DROP AIR121 KeybindA PRE;`
+
+`|    if KeybindA.adg => "Output1" > 72{`
+
+`|    |    print("holiday event one");`
+
+`|    |    WAIT 1112S;`
+
+`|    }`
+
+`|     if KeybindA.adg => "Output2" > 72{`
+
+`|    |    print("holiday event two");`
+
+`|    |    WAIT 1112S;`
+
+`|    }`
+
+`|    if KeybindA.adg => "Output3" > 72{`
+
+`|    |    print("holiday event three");`
+
+`|    |    WAIT 1112S;`
+
+`|    }`
+
+`|    if KeybindA.adg => "Output4" > 72{`
+
+`|    |    print("holiday event four");`
+
+`|    |    WAIT 1112S;`
+
+`|    }`
+
+`|    if KeybindA.adg => "Output5" > 72{`
+
+`|    |    print("holiday event five");`
+
+`|    |    WAIT 1112S;`
+
+`|    }`
+
+`|    if KeybindA.adg => "Output6" > 72{`
+
+`|    |    print("holiday event six");`
+
+`|    |    WAIT 1112S;`
+
+`|    }`
+
+`|    if KeybindA.adg => "Output7" > 72{`
+
+`|    |    print("holiday event seven");`
+
+`|    |    WAIT 1112S;`
+
+`|    }`
+
+`|    if KeybindA.adg => "Output8" > 72{`
+
+`|   |    print("holiday event eight");`
+
+`|   |    WAIT 1112S;`
+
+`|   }`
+
+`|    C:\Iron_Forge;`
+
+`}`
+
+`else if 1 => "Display" => "Output4" < 72{`
+
+`|    C:\GnomeraganAllegiance'c';`
+
+`|    "1111S" = "11S";`
+
+`|    C:\Iron_Forge;`
+
+`}`
+
+Anyways this uses a runtime variable to modify the seconds timing of the running inf or very large loop.
