@@ -2100,7 +2100,7 @@ __Chat Bot__
 
 This is the chat bot which works a million times and no more.
 
-`var d = -1000000`
+`lazy var d = -1000000`
 
 `pack-import Digital Canyon Echo Trial C:\JudyHops|d+=1<1|`
 
