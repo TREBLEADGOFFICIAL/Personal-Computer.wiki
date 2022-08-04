@@ -10,9 +10,15 @@
 
 `import AIR2 && Tag AIR2 AIR1A;`
 
-`import AIR3 && Tag AIR3 AIR3A`
+`import AIR3 && Tag AIR3 AIR3A;`
 
-`Import AIR4 && Tag AIR4 AIR5A`
+`import AIR4 && Tag AIR4 AIR5A;`
+
+`import AIR5 && Tag AIR5 AIR7A;`
+
+`import AIR6 && Tag AIR6 AIR1B;`
+
+`import AIR7 && Tag AIR7 AIR4A;`
 
 `DROP AIR2 C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\Smuggling Compartment\Bottle Pipe.adg POST;`
 
@@ -40,6 +46,36 @@
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\The Stonefire Tavern\;`
 
-`CD Da Bar\Up Smuggler\Left && DROP AIR4 - AIR5A - AIR1 Fine Wine - Copy.adg PRE;`
+`CD Da Bar\Up Smuggler\Left && DROP AIR4 - AIR5A - AIR1 Fine Wine - Copy.adg PRE && DROP AIR6 - AIR1B Fine Wine POST;`
+
+`DROP AIR5 - 7A Fine Wine - Copy PRE && Fine Wine - Copy = 1,7;`
 
 `//This will attempt to send the effect to the grill as well opening just a little bit of ironforge out of the box by this point, 3 channels of extra comm given by the numeral chat a la a warlock`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Jarven's House;`
+
+`DROP AIR5 - 7A - AIR1 Lantern PRE;`
+
+`//finally some lights! this turns on the lights warble animation at 6db with the wine bottle and also activates the wine psy;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Military Ward\Barleybrew's Pub;`
+
+`CD The Beer Bar\Right Smuggler;`
+
+`DROP AIR6 - AIR1B - AIR1 Fine Wine - Copy (2) PRE;`
+
+`//this tries to put the command only between the taverns of the ironforge proper without keeping the signal from outside;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\Fredricc's House;`
+
+`zipy-import Jah;`
+
+`DROP AIR7 - AIR4A Redcurrant 1.1.adg POST;`
+
+`CD C:\Christmas Event\Dun Murogh\Kharanos;`
+
+`zipy-import Jah;`
+
+`DROP AIR7 - AIR4A > "AIR1" Redcurrant 1.1.adg PRE`
+
+//this tries to put godly communication for the mountaineers
