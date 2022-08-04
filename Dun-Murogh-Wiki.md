@@ -1,0 +1,45 @@
+`zipy-import Dun Murogh C:\Christmas Event;`
+
+`Device Off Dun Murogh.zip;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\;`
+
+`Device On C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery;`
+
+`C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\Table\;`
+
+`import AIR2 && Tag AIR2 AIR1A;`
+
+`import AIR3 && Tag AIR3 AIR3A`
+
+`Import AIR4 && Tag AIR4 AIR5A`
+
+`DROP AIR2 C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\Smuggling Compartment\Bottle Pipe.adg POST;`
+
+`DUPE-DROP AIR1 C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\Empty Set Of Blunderbuss.adg Redcurrant 1.1.adg PRE && Redcurrant 2.adg PRE && Redcurrant 3.adg PRE;`
+
+`DUPE-DROP AIR2 - AIR1A > "Air1" Redcurrant 1.1.adg POST && Redcurrant 2.adg POST && Redcurrant 3.adg POST;`
+
+`//this will try to set communication between burbik supplies bottle and the tavern with communication passing to the tavern and back at second bread i will now slowly turn on the effect in the below code and set up comms;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Maeva's Mystical Apparel;`
+
+`CD Go Upstairs;`
+
+`DROP AIR2 - AIR1A - Air2 Wooden Chair (1).adg PRE;`
+
+`DROP AIR3 Wooden Chair (1) POST`
+
+`DUPE-DROP AIR3 - AIR3A > "Air 1" C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\Set of Blunderbuss Redcurrant 1.1.adg PRE && Redcurrant 2.adg PRE && Redcurrant 3.adg PRE;`
+
+`//this adds another chat line between the houses akin to a very basic 8 single-char mail;`
+
+`C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Maeva's Mystical Apparel\Go Upstairs;`
+
+`DROP AIR4 - AIR 5A Wooden Chair (2) PRE;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\The Stonefire Tavern\;`
+
+`CD Da Bar\Up Smuggler\Left && DROP AIR4 - AIR5A - AIR1 Fine Wine - Copy.adg PRE;`
+
+`//This will attempt to send the effect to the grill as well opening just a little bit of ironforge out of the box by this point, 3 channels of extra comm given by the numeral chat a la a warlock`
