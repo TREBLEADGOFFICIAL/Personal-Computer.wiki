@@ -344,3 +344,80 @@
 
 `//Substantially Improved!;`
 
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Deepmountain Mining And Jewelcrafting;`
+
+`CD \Go Downstairs\Globe Table && DROP Best Bread > "Air1" Dwarven High Back Chair.adg PRE;`
+
+`Device On C:\Users\feyde\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Finespindle's Leather Goods;`
+
+`DUPE-DROP Best Bread > "Air2 \Go Downstairs\Table\Blunderbuss Rack\Redcurrant 1.1.adg PRE && Redcurrant 2.adg PRE && Redcurrant 1.adg PRE;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Haberdashers'`
+
+`DROP Best Bread > "Air3" Lantern - Copy (2) - Copy.adg PRE;`
+
+`Device On C:\Users\feyde\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Ironforge Physician;`
+
+`CD Go Upstairs && DROP Whose Bread > "Air2" Fine Wine.adg PRE;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Jobi Beatnik's House;`
+
+`CD Empty Blunderbuss Rack && DUPE-DROP Whose Bread > "Air3" Redcurrant 1.adg && Redcurrant 2.adg;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Seer Davay's (David's) Seer Shoppe;`
+
+`DUPE-DROP Das Bred > "Air2" Lantern - Copy - Copy.adg PRE;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Stonebrow's Clothier;`
+
+`DROP Das Bred > "Air3" Lantern - Copy - Copy - Copy PRE;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\The High Seat;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Thistlefuzz Arcanery;`
+
+`DROP AIR11 - AIR1C > "Air2" > Lantern - Copy - Copy;`
+
+`Device On C:\Users\feyde\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\Reagulus' House;`
+
+`CD Wheelbarow;`
+
+`DROP AIR1 - AIR2A - "Air3" Mid SR.adg PRE;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\The Library;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\Fishing Clan;`
+
+`CD Go Downstairs;`
+
+`CD Table;`
+
+`DROP AIR2 - AIR1A > "Air3" Medical Flagon.adg PRE;`
+
+//Improved Further!
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee ZForlorn Cavern\Lil Arby's House;`
+
+`DROP AIR4 - AIR5A > "Air3" Wooden Chair.adg PRE;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee ZForlorn Cavern\Mad Hatter's Painting;`
+
+`DROP AIR5 - AIR7A > "Air3" Lantern.adg PRE;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee ZForlorn Cavern\Stoneblade's`
+
+`CD \Go Downstairs\Side Table 2\ && DROP AIR6 - AIR1B Blunderbuss.adg PRE;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee ZForlorn Cavern\Traveling Fisherman;`
+
+`DROP AIR6 - AIR1B > "Air3" Lantern - Copy.adg PRE;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee ZForlorn Cavern\Tynus Venomsprout's House;`
+
+`DROP AIR7 - AIR4A > "Air3" Lantern - Copy.adg PRE;`
+
+`CD \Go Downstairs\Smuggling Compartment;`
+
+`Tag Freshly Baked Bread Ice Cold Milk;`
+
+`Device On C:\Christmas Event\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Tinker Town;`
