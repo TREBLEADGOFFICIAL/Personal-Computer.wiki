@@ -8,7 +8,12 @@
 
 `C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\Table\;`
 
-`infinite air;`
+`import AIR1 && Rename AIR1 AIR2;`
+`import AIR1 && Rename AIR1 AIR2;`
+`import AIR1 && Rename AIR1 AIR2;`
+`import AIR1 && Rename AIR1 AIR2;`
+`import AIR1 && Rename AIR1 AIR2;`
+`import AIR1 && Rename AIR1 AIR2;`
 
 `import AIR1 && Tag AIR1 AIR2A;`
 
@@ -30,7 +35,11 @@
 
 `import AIR10 && Tag AIR10 AIR1E;`
 
-`end infinite air;`
+`import AIR11 && Tag AIR11 AIR1C;`
+
+`import AIR12 && Tag AIR12 AIR2C;`
+
+`import AIR13 && Tag Air13 AIR2B`
 
 `DROP AIR2 C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\Smuggling Compartment\Bottle Pipe.adg POST;`
 
@@ -119,3 +128,13 @@
 `DROP AIR10 - AIR1E > "AIR1" Redcurrant 2.adg PRE;`
 
 `//WoW this does a lot, it sets up most of the standard gryffindor areas like the inns and such so to speak. but saves so much power!;`
+
+`Device On C:\Users\feyde\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Johnson and Johnson;`
+
+`DROP AIR11 - AIR1C Dwarven High Back Chair.adg - Copy PRE;`
+
+`DROP AIR12 - AIR1F Dwarven High Back Chair.adg PRE;`
+
+`DROP AIR12 - AIR2C Dwarven High Back Chair.adg POST;`
+
+`DROP AIR13 - AIR2B Dwarven High Back Chair - Copy POST;`
