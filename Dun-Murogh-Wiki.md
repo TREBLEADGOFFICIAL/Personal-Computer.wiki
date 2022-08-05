@@ -26,6 +26,8 @@
 
 `import AIR9 && Tag AIR9 AIR1D;`
 
+`import AIR10 && Tag AIR10 AIR1E;`
+
 `end infinite air;`
 
 `DROP AIR2 C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\Smuggling Compartment\Bottle Pipe.adg POST;`
