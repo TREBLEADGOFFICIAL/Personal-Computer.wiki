@@ -10,6 +10,8 @@
 
 `infinite air;`
 
+`import AIR1 && Tag AIR1 AIR2A;`
+
 `import AIR2 && Tag AIR2 AIR1A;`
 
 `import AIR3 && Tag AIR3 AIR3A;`
@@ -32,7 +34,7 @@
 
 `DROP AIR2 C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\Smuggling Compartment\Bottle Pipe.adg POST;`
 
-`DUPE-DROP AIR1 C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\Empty Set Of Blunderbuss.adg Redcurrant 1.1.adg PRE && Redcurrant 2.adg PRE && Redcurrant 3.adg PRE;`
+`DUPE-DROP AIR1 - 2A C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\Empty Set Of Blunderbuss.adg Redcurrant 1.1.adg PRE && Redcurrant 2.adg PRE && Redcurrant 3.adg PRE;`
 
 `DUPE-DROP AIR2 - AIR1A > "Air1" Redcurrant 1.1.adg POST && Redcurrant 2.adg POST && Redcurrant 3.adg POST;`
 
