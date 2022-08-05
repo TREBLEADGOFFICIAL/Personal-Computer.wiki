@@ -1,6 +1,10 @@
 `zipy-import Dun Murogh C:\Christmas Event;`
 
-`Device Off Dun Murogh.zip;`
+`Global Device Off Dun Murogh.zip;`
+
+`Device On Dun Murogh.zip;`
+
+`//doesn't work until individually turned on now hehe`
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\;`
 
@@ -376,13 +380,13 @@
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Thistlefuzz Arcanery;`
 
-`DROP AIR11 - AIR1C > "Air2" > Lantern - Copy - Copy;`
+`DUPE-DROP AIR11 - AIR1C > "Air2" > Lantern - Copy - Copy;`
 
 `Device On C:\Users\feyde\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\Reagulus' House;`
 
 `CD Wheelbarow;`
 
-`DROP AIR1 - AIR2A - "Air3" Mid SR.adg PRE;`
+`DUPE-DROP AIR1 - AIR2A - "Air3" Mid SR.adg PRE;`
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\The Library;`
 
@@ -392,17 +396,17 @@
 
 `CD Table;`
 
-`DROP AIR2 - AIR1A > "Air3" Medical Flagon.adg PRE;`
+`DUPE-DROP AIR2 - AIR1A > "Air3" Medical Flagon.adg PRE;`
 
 `//Improved Further!`
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee ZForlorn Cavern\Lil Arby's House;`
 
-`DROP AIR4 - AIR5A > "Air3" Wooden Chair.adg PRE;`
+`DUPE-DROP AIR4 - AIR5A > "Air3" Wooden Chair.adg PRE;`
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee ZForlorn Cavern\Mad Hatter's Painting;`
 
-`DROP AIR5 - AIR7A > "Air3" Lantern.adg PRE;`
+`DUPE-DROP AIR5 - AIR7A > "Air3" Lantern.adg PRE;`
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee ZForlorn Cavern\Stoneblade's`
 
@@ -410,11 +414,11 @@
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee ZForlorn Cavern\Traveling Fisherman;`
 
-`DROP AIR6 - AIR1B > "Air3" Lantern - Copy.adg PRE;`
+`DUPE-DROP AIR6 - AIR1B > "Air3" Lantern - Copy.adg PRE;`
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee ZForlorn Cavern\Tynus Venomsprout's House;`
 
-`DROP AIR7 - AIR4A > "Air3" Lantern - Copy.adg PRE;`
+`DUPE-DROP AIR7 - AIR4A > "Air3" Lantern - Copy.adg PRE;`
 
 `CD \Go Downstairs\Smuggling Compartment\;`
 
@@ -439,5 +443,7 @@
 `CD C:\Christmas Event\Dun Murogh\Kharanos\Leper Gnome Experiments\Inside, Puppy\Second Smuggler && DROP AIR8 - AIR6A > "Air3" Fine Wine.adg PRE;`
 
 `Device On C:\Christmas Event\Dun Murogh\Kharanos\Coldridge Pass\Coldridge Valley\Anvilmar;`
+
+`DUPE-DROP AIR8 - AIR6A > "Air3" C:\Christmas Event\Dun Murogh\Kharanos\Coldridge Pass\Coldridge Valley\Anvilmar\Go Left\Set of Blunderbuss\Redcurrant 1.1.adg PRE && Redcurrant 2.adg PRE && Redcurrant 1.adg PRE;`
 
 `CD C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\Side Table && Tag Unsliced Bread Sliced Bread (3);`
