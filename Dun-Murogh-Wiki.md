@@ -8,12 +8,55 @@
 
 `C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\Table\;`
 
+`import Sliced Bread (1) && Rename Sliced Bread (1) AIR1 && Save AIR1;`
+
 `import AIR1 && Rename AIR1 AIR2;`
-`import AIR1 && Rename AIR1 AIR2;`
-`import AIR1 && Rename AIR1 AIR2;`
-`import AIR1 && Rename AIR1 AIR2;`
-`import AIR1 && Rename AIR1 AIR2;`
-`import AIR1 && Rename AIR1 AIR2;`
+
+`Save AIR2;`
+
+`import AIR1 && Rename AIR1 AIR3;`
+
+`Save AIR3;`
+
+`import AIR1 && Rename AIR1 AIR4;`
+
+`Save AIR4;`
+
+`import AIR1 && Rename AIR1 AIR5;`
+
+`Save AIR5;`
+
+`import AIR1 && Rename AIR1 AIR6;`
+
+`Save AIR6;`
+
+`import AIR1 && Rename AIR1 AIR7;`
+
+`Save AIR7;`
+
+`import AIR1 && Rename AIR1 AIR8;`
+
+`Save AIR8;`
+
+`import AIR1 && Rename AIR1 AIR9;`
+
+`Save AIR9;`
+
+`import AIR1 && Rename AIR1 AIR10;`
+
+`Save AIR10;`
+
+`import AIR1 && Rename AIR1 AIR11;`
+
+`Save AIR11;`
+
+`import AIR1 && Rename AIR1 AIR12;`
+
+`Save AIR12;`
+
+`import AIR1 && Rename AIR1 AIR13;`
+
+`Save AIR13;`
 
 `import AIR1 && Tag AIR1 AIR2A;`
 
@@ -119,6 +162,8 @@
 
 `DROP Sliced Bread (1) - Unitary Bread - AIR1 Fine Wine - Copy.adg PRE;`
 
+`DROP AIR11 Fine Wine.adg PRE;`
+
 `DROP AIR10 - AIR1E Fine Wine - Copy POST;`
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Fizzlespinner's General Goods;`
@@ -138,3 +183,99 @@
 `DROP AIR12 - AIR2C Dwarven High Back Chair.adg POST;`
 
 `DROP AIR13 - AIR2B Dwarven High Back Chair - Copy POST;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Sarah Karmoody's House;`
+
+`CD Downstairs\Blunderbuss Rack\;`
+
+`DUPE-DROP AIR11 - AIR1C > "AIR1" Redcurrant 1.adg && Redcurrant 2.adg;`
+
+`Device On C:\Christmas Event\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Talvash's House;`
+
+`CD Smuggling Compartment && DROP AIR13 - AIR2B Fine Wine - Copy PRE;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Zanis' House;`
+
+`CD Go Downstairs\Food Table\`
+
+`Tag Sliced Bread (1) My Bread;`
+
+`Tag Sliced Bread (2) The Bread;`
+
+`CD UP;`
+
+`DROP The Bread Blunderbuss (1) PRE;`
+
+`DROP AIR3 C:\Christmas Event\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Talvash's House\Smuggling Compartment\Fine Wine - Copy POST && CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Zanis' House;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\To the Great Forge\Bong Room && NULLIFY TARGETING 0S;`
+
+`CD UP;`
+
+`CD To the Great Forge;`
+
+`CD Bong Room;`
+
+`CD Table;`
+
+`DROP My Bread Medical Flagon PRE;`
+
+`DROP My Bread > "Air1" C:\Christmas Event\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Talvash's House\Smuggling Compartment\Fine Wine - Copy (4).adg && CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\To the Great Forge\Bong Room\To Downstairs;`
+
+`CD End Table;`
+
+`Tag Sliced Bread Das Bred;`
+
+`CD UP;`
+
+`CD Smuggling Rack;`
+
+`DROP Das Bred > "Air1" Fine Wine.adg;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\To the Great Forge\Resting Room;`
+
+`DROP Das Bred \Table\Flagon.adg PRE;`
+
+`Tag Sliced Bread The Breado;`
+
+`DROP The Breado Flagon.adg POST;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Barim's Reagent Shoppe;`
+
+`DUPE-DROP The Breado > "Air2" \Go Upstairs\Farther Upstairs\Lantern - Copy.adg && Lantern.adg;`
+
+`CD UP UP UP && Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Flinthammers Armor;`
+
+`DROP The Breado - Air2 \Upstairs\Go Upstairs\Lantern;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Flinthammer's Home;`
+
+`CD Half Blunderbuss Rack`
+
+`DUPE-DROP The Breado > "Air3" Redcurrant 1.1 PRE && Redcurrant 1.adg PRE;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Ironforge Visitor's Center;`
+
+`CD \Go Downstairs\Side Table\;`
+
+`Tag Sliced Bread My Edibles;`
+
+`DUPE-DROP My Edibles - Air1 Fine Wine.adg PRE && C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Flinthammers Armor\Upstairs\Go Upstairs\Lantern POST && CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Ironforge Visitor's Center;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Larkin Thunderbrew's House;`
+
+`CD Blunderbuss Rack (2.3) && DROP My Edibles Short Blunderbuss.adg PRE;`
+
+`CD UP && Table;`
+
+`Tag Sliced Bread My Breadd;`
+
+`DROP My Breadd UP && Blunderbuss Rack (2.3) Short Blunderbuss.adg POST;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Masonry Headquarters;`
+
+`CD Go Downstairs;`
+
+`DROP My Breadd > "Air1" Lantern.adg PRE;`
+
+//this turns on substantially more of ironforge's comms
