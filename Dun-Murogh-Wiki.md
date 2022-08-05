@@ -416,8 +416,28 @@
 
 `DROP AIR7 - AIR4A > "Air3" Lantern - Copy.adg PRE;`
 
-`CD \Go Downstairs\Smuggling Compartment;`
+`CD \Go Downstairs\Smuggling Compartment\;`
 
 `Tag Freshly Baked Bread Ice Cold Milk;`
 
+`CD UP;`
+
+`DROP Ice Cold Milk > "Air1" Lantern - Copy.adg POST;`
+
 `Device On C:\Christmas Event\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Tinker Town;`
+
+`Device On C:\Christmas Event\Dun Murogh\Kharanos\Bingy Featherwhistle's Camp;`
+
+`CD Baldwin Mountain House && CD Entrance && CD Blunderbuss Rack && DUPE-DROP Ice Cold Milk > "Air2" Redcurrant 1.1.adg PRE && Redcurrant 2.adg PRE && Redcurrant 1.adg PRE;`
+
+`CD UP && CD UP && CD UP && CD UP && CD Beldin's Dacha;`
+
+`CD Entrance && CD Hidden Blunderbuss && DROP Ice Cold Milk Redcurrant 2.adg;`
+
+`Device On C:\Christmas Event\Dun Murogh\Kharanos\Leper Gnome Experiments;`
+
+`CD C:\Christmas Event\Dun Murogh\Kharanos\Leper Gnome Experiments\Inside, Puppy\Second Smuggler && DROP AIR8 - AIR6A > "Air3" Fine Wine.adg PRE;`
+
+`Device On C:\Christmas Event\Dun Murogh\Kharanos\Coldridge Pass\Coldridge Valley\Anvilmar;`
+
+`CD C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\Side Table && Tag Unsliced Bread Sliced Bread (3);`
