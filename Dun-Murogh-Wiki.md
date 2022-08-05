@@ -8,6 +8,8 @@
 
 `C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\Table\;`
 
+`infinite air;`
+
 `import AIR2 && Tag AIR2 AIR1A;`
 
 `import AIR3 && Tag AIR3 AIR3A;`
@@ -19,6 +21,12 @@
 `import AIR6 && Tag AIR6 AIR1B;`
 
 `import AIR7 && Tag AIR7 AIR4A;`
+
+`import AIR8 && Tag AIR8 AIR6A;`
+
+`import AIR9 && Tag AIR9 AIR1D;`
+
+`end infinite air;`
 
 `DROP AIR2 C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\Smuggling Compartment\Bottle Pipe.adg POST;`
 
@@ -79,3 +87,31 @@
 `DROP AIR7 - AIR4A > "AIR1" Redcurrant 1.1.adg PRE`
 
 `//this tries to put godly communication for the mountaineers`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Cask 'n' Anvil`
+
+`CD Stonefire Grill Table`
+
+`DUPE-DROP AIR8 - AIR6A > "Air1" Chair (1).adg PRE && Chair (2).adg PRE && Chair (3).adg PRE && Chair (4).adg PRE;`
+
+`DROP AIR8 - AIR6A C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Military Ward\Barleybrew's Pub\The Beer Bar\Right Smuggler\Fine Wine - Copy.adg PRE;`
+
+`DROP AIR9 - AIR1D C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Military Ward\Barleybrew's Pub\The Beer Bar\Right Smuggler\Fine Wine - Copy.adg POST;`
+
+`Device On C:\Users\feyde\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\The Bronze Kettle\ && CD Go Downstairs\Smuggling COMPARTMENT && DROP AIR8 - 1D Sliced Bread (1) PRE;`
+
+`Tag Sliced Bread (1) Unitary Bread;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Longberry's Reagents;`
+
+`DROP Sliced Bread (1) - Unitary Bread - AIR1 Fine Wine - Copy.adg PRE;`
+
+`DROP AIR10 - AIR1E Fine Wine - Copy POST;`
+
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Fizzlespinner's General Goods;`
+
+`CD Table;`
+
+`DROP AIR10 - AIR1E > "AIR1" Redcurrant 2.adg PRE;`
+
+`//WoW this does a lot, it sets up most of the standard gryffindor areas like the inns and such so to speak. but saves so much power!;`
