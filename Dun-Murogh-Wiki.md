@@ -88,13 +88,13 @@
 
 `zipy-import Jah;`
 
-`DROP AIR7 - AIR4A > "AIR1" Redcurrant 1.1.adg PRE`
+`DROP AIR7 - AIR4A > "AIR1" Redcurrant 1.1.adg PRE;`
 
-`//this tries to put godly communication for the mountaineers`
+`//this tries to put godly communication for the mountaineers;`
 
-`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Cask 'n' Anvil`
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Cask 'n' Anvil;`
 
-`CD Stonefire Grill Table`
+`CD Stonefire Grill Table;`
 
 `DUPE-DROP AIR8 - AIR6A > "Air1" Chair (1).adg PRE && Chair (2).adg PRE && Chair (3).adg PRE && Chair (4).adg PRE;`
 
