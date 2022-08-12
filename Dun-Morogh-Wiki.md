@@ -954,11 +954,11 @@
 
 `| }`
 
-`| if RareDuope2.adg => "Output8" > 72{`
+`}`
 
-`| | RareDuope2.adg = 0x100 && 0x010 && 0x001 & 00x001;`
+`if RareDuope2.adg => "Output8" > 72{`
 
-`| }`
+`RareDuope2.adg = 0x100 && 0x010 && 0x001 & 00x001;`
 
 `}`
 
