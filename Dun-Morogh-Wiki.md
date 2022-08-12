@@ -908,43 +908,43 @@
 
 `| if RareDuope2.adg => "Output7" < 72{`
 
-`| RareDuope2.adg = 00x001;`
+`| | RareDuope2.adg = 00x001;`
 
 `| }`
 
 `| if RareDuope2.adg => "Output6" < 72{`
 
-`| RareDuope2.adg = 0x010;`
+`| | RareDuope2.adg = 0x010;`
 
 `| }`
 
 `| if RareDuope2.adg => "Output5" < 72{`
 
-`| RareDuope2.adg = 0x001;`
+`| | RareDuope2.adg = 0x001;`
 
 `| }`
 
 `| if RareDuope2.adg => "Output4" < 72{`
 
-`| RareDuope2.adg =  00x001 &&  0x001 &&  00x010 && 0x100;`
+`| | RareDuope2.adg =  00x001 &&  0x001 &&  00x010 && 0x100;`
 
 `| }`
 
 `| if RareDuope2.adg => "Output3" < 72{`
 
-`| RareDuope2.adg =  00x001;`
+`| | RareDuope2.adg =  00x001;`
 
 `| }`
 
 `| if RareDuope2.adg => "Output2" < 72{`
 
-`| RareDuope2.adg =  00x001 && 0x010;`
+`| | RareDuope2.adg =  00x001 && 0x010;`
 
 `| }`
 
 `| if RareDuope2.adg => "Output1" < 72{`
 
-`| RareDuope2.adg =  00x001;`
+`| | RareDuope2.adg =  00x001;`
 
 `| }`
 
