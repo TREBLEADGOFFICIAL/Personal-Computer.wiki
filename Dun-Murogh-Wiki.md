@@ -1,14 +1,14 @@
-`zipy-import Dun Murogh C:\Christmas Event;`
+`zipy-import Dun Murogh C:\Christmas Event\;`
 
 `Global Device Off Dun Murogh.zip;`
 
 `Device On Dun Murogh.zip;`
 
-`//doesn't work until individually turned on now hehe`
+`//doesn't work until individually turned on now hehe;`
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\;`
 
-`Device On C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery;`
+`Device On C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\;`
 
 `C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\Table\;`
 
@@ -86,7 +86,7 @@
 
 `import AIR12 && Tag AIR12 AIR2C;`
 
-`import AIR13 && Tag Air13 AIR2B`
+`import AIR13 && Tag Air13 AIR2B;`
 
 `DROP AIR2 C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Burbik's Supplies\Smuggling Compartment\Bottle Pipe.adg POST;`
 
@@ -102,7 +102,7 @@
 
 `DROP AIR2 - AIR1A - Air2 Wooden Chair (1).adg PRE;`
 
-`DROP AIR3 Wooden Chair (1) POST`
+`DROP AIR3 Wooden Chair (1) POST;`
 
 `DUPE-DROP AIR3 - AIR3A > "Air 1" C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\Set of Blunderbuss Redcurrant 1.1.adg PRE && Redcurrant 2.adg PRE && Redcurrant 3.adg PRE;`
 
@@ -158,7 +158,7 @@
 
 `DROP AIR9 - AIR1D C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Military Ward\Barleybrew's Pub\The Beer Bar\Right Smuggler\Fine Wine - Copy.adg POST;`
 
-`Device On C:\Users\feyde\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\The Bronze Kettle\ && CD Go Downstairs\Smuggling COMPARTMENT && DROP AIR8 - 1D Sliced Bread (1) PRE;`
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\The Bronze Kettle\ && CD Go Downstairs\Smuggling COMPARTMENT && DROP AIR8 - 1D Sliced Bread (1) PRE;`
 
 `Tag Sliced Bread (1) Unitary Bread;`
 
@@ -178,7 +178,7 @@
 
 `//WoW this does a lot, it sets up most of the standard gryffindor areas like the inns and such so to speak. but saves so much power!;`
 
-`Device On C:\Users\feyde\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Johnson and Johnson;`
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Johnson and Johnson;`
 
 `DROP AIR11 - AIR1C Dwarven High Back Chair.adg - Copy PRE;`
 
@@ -210,7 +210,9 @@
 
 `DROP The Bread Blunderbuss (1) PRE;`
 
-`DROP The Bread > "AIR3" C:\Christmas Event\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Talvash's House\Smuggling Compartment\Fine Wine - Copy POST && CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Zanis' House;`
+`DROP The Bread > "AIR3" C:\Christmas Event\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Talvash's House\Smuggling Compartment\Fine Wine - Copy POST`
+
+`CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Zanis' House;`
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\To the Great Forge\Bong Room && NULLIFY TARGETING 0S;`
 
@@ -224,7 +226,9 @@
 
 `DROP My Bread Medical Flagon PRE;`
 
-`DROP My Bread > "Air1" C:\Christmas Event\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Talvash's House\Smuggling Compartment\Fine Wine - Copy (4).adg && CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\To the Great Forge\Bong Room\To Downstairs;`
+`DROP My Bread > "Air1" C:\Christmas Event\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\Talvash's House\Smuggling Compartment\Fine Wine - Copy (4).adg`
+
+`CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Zee Mystic Ward\To the Great Forge\Bong Room\To Downstairs;`
 
 `CD End Table;`
 
@@ -264,7 +268,9 @@
 
 `Tag Sliced Bread My Edibles;`
 
-`DUPE-DROP My Edibles - Air1 Fine Wine.adg PRE && C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Flinthammers Armor\Upstairs\Go Upstairs\Lantern POST && CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Ironforge Visitor's Center;`
+`DUPE-DROP My Edibles - Air1 Fine Wine.adg PRE && C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Flinthammers Armor\Upstairs\Go Upstairs\Lantern POST;`
+
+`CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Ironforge Visitor's Center;`
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Larkin Thunderbrew's House;`
 
@@ -310,7 +316,11 @@
 
 `Tag Sliced Bread Our Bread!;`
 
-`CD UP && CD Blunderbuss Table && DROP Our Bread! Redcurrant 2.adg PRE && DROP OUR BREAD > "Air1" C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Pella's House\Smuggling Compartment\Dwarven Highback Chair.adg POST && CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Military Ward\Craghelm's House;`
+`CD UP && CD Blunderbuss Table`
+
+`DROP Our Bread! Redcurrant 2.adg PRE && DROP OUR BREAD > "Air1" C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Pella's House\Smuggling Compartment\Dwarven Highback Chair.adg POST`
+
+`CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Military Ward\Craghelm's House;`
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Military Ward\Craghelm's Plate and Chain;`
 
@@ -332,7 +342,13 @@
 
 `CD \Go Downstairs\Back Table\ && Tag Sliced Bread (1) Woot Bread && Tag Sliced Bread (2) Whose Bread;`
 
-`UP && CD Table && Drop Woot Bread Flagon.adg PRE && DUPE-DROP Woot Bread > "Air1" C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Military Ward\Hall of Arms\Left Short Blunderbuss\Redcurrant 1.1.adg POST && Redcurrant 1 POST && Redcurrant 2 POST; && CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Military Ward\To the Great Forge\Supply Room;`
+`UP && CD Table`
+
+`Drop Woot Bread Flagon.adg PRE`
+
+`DUPE-DROP Woot Bread > "Air1" C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Military Ward\Hall of Arms\Left Short Blunderbuss\Redcurrant 1.1.adg POST && Redcurrant 1 POST && Redcurrant 2 POST;`
+
+`CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Military Ward\To the Great Forge\Supply Room;`
 
 `Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Deathklok House;`
 
@@ -352,7 +368,7 @@
 
 `CD \Go Downstairs\Globe Table && DROP Best Bread > "Air1" Dwarven High Back Chair.adg PRE;`
 
-`Device On C:\Users\feyde\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Finespindle's Leather Goods;`
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Great Forge\Finespindle's Leather Goods;`
 
 `DUPE-DROP Best Bread > "Air2 \Go Downstairs\Table\Blunderbuss Rack\Redcurrant 1.1.adg PRE && Redcurrant 2.adg PRE && Redcurrant 1.adg PRE;`
 
@@ -382,7 +398,7 @@
 
 `DUPE-DROP AIR11 - AIR1C > "Air2" > Lantern - Copy - Copy;`
 
-`Device On C:\Users\feyde\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\Reagulus' House;`
+`Device On C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\Reagulus' House;`
 
 `CD Wheelbarow;`
 
@@ -447,3 +463,505 @@
 `DUPE-DROP AIR8 - AIR6A > "Air3" C:\Christmas Event\Dun Murogh\Kharanos\Coldridge Pass\Coldridge Valley\Anvilmar\Go Left\Set of Blunderbuss\Redcurrant 1.1.adg PRE && Redcurrant 2.adg PRE && Redcurrant 1.adg PRE;`
 
 `CD C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\Side Table && Tag Unsliced Bread Sliced Bread (3);`
+
+`CD C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room;`
+
+`//This is where the first adventure ends and the premium second adventure begins.;`
+
+`CD Cooking Room && CD Downstairs && CD Go Downstairs && CD Go to the Right && CD Eating Table;`
+
+`DROP Nathan's Sliced Bread > "Air1" Lantern POST;`
+
+`Tag Nathan's Sliced Bread Dave's Killer Bread;`
+
+`CD UP && CD Smuggling Compartment;`
+
+`Tag Nathan's Sliced Bread Roti Chapati;`
+
+`CD C:\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\Reagulus' House\Wheelbarow;`
+
+`DROP Roti Chapati Mid SR.adg PRE && DROP Dave's Killer Bread Mid SR POST;`
+
+`CD UP && CD UP;`
+
+`CD \Fredricc's House\`
+
+`CD C:\Users\feyde\Music\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\Fredricc's House;`
+
+`//This triggers the api but then exits it so we can go exploring more!!`
+
+`advanced-pack-import North Hover Center;`
+
+`global Fine Wine.adg = 1;`
+
+`if FineWineGlobal1 > 72{`
+
+`| lookup if IronforgeGuard => "Macro7" > 72`
+
+`| | import IronforgeGuard;`
+
+`| | IronforgeGuard = 1;`
+
+`| | save IronforgeGuard;`
+
+`| if IronforgeGuard => "Macro3" > 72{`
+
+`| | Quest = "One, Two, Three Four";`
+
+`| }`
+
+`}`
+
+`global Fine Wine.adg = 1;`
+
+`anyif LanternGlobal7 > 72{`
+
+`| WAIT |100S|;`
+
+`| if QuestC2 > 72{`
+
+`| | guild.println("Wolves!!!");`
+
+`}`
+
+`CD C:\`
+
+`pack-zipy-import Bolt of Mageweave.zip 3 AUDIO;`
+
+`var a = 1;`
+
+`var b = 2;`
+
+`if MIDICC7 > 72;`
+
+`| b = 3;`
+
+`};`
+
+`if MIDICC3 > 72{;`
+
+`| b = 2;`
+
+`};`
+
+`for 1 in b{;`
+
+`| Tag Extender (|a|) AiR (|a|);`
+
+`| a += 1;`
+
+`};`
+
+`zipy-import Monk's Robe;`
+
+`DROP AiR (1) C:\Bolt Of Mageweave PRE;`
+
+`PRE import Pack-Get C:\Bolt of Mageweave\Bolt of Mageweave\Quest Builder Utility\Keybind Keylogger 2.0 Guide.alp\Keybind Keylogger 2.0 Guide\Keybind Keylogger 2.0 Guide.als\3 AUDIO\KeybindA;`
+
+`MIDICCHARDLEFTCAMERATORQUE = "2";`
+
+`MIDICCLEFTCAMERATORQUE = "1";`
+
+`MIDICCUPACTORDISPLACE = "8";`
+
+`MIDICCRIGHTCAMERATORQUE = "4";`
+
+`MIDICCHARDRIGHTCAMERATORQUE = "6";`
+
+`CD C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery;`
+
+`EXIT North Hover Center C:\Users\(your username)\Desktop;`
+
+`CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\Fredricc's House;`
+
+`//this enters the center again after exiting;`
+
+`advanced-pack-import North Hover Center;`
+
+`Questlog = 1,2;`
+
+`global Teegeli Merowitz.adg = 1;`
+
+`lazy global ending if Teegeli Merowitz.adg => "Macro 3" > 72`
+
+`|    if Questlog.adg => "QuestC1" > 72{`
+
+`|    |    DROP Dave's Killer Bread > "Air1" UP && \Reagulus' House\Wheelbarow\Mid SR.adg POST;`
+
+`|    |    CD C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\Cooking Room\Downstairs\Go Downstairs\Go to the Right\;`
+
+`|    |    Lantern.adg = 6;`
+
+`|    |    CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\Reagalus' House;`
+
+`|    |    if Mid SR => "Display" => Output6 || Output7 > 72{`
+
+`|    |    |    Questlog.adg = 3,4 && Teegeli Merowitz.adg = 2;"`
+
+`|    |    }`
+
+`|    |    if Teegeli Merotwitz = Macro 4 > 72{`
+
+`|    |    |    if Mid SR => "Display" => Output6 || Output7 > 72{`
+
+`|    |    |    |    Actionsys.adg = 1,2 && Teegeli Merowitz.adg = 2;`
+
+`|    |    |    }`
+
+`|    |    }`
+
+`|    }`
+
+`|    CD C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\Cooking Room\Downstairs\Go Downstairs\Go to the Right\;`
+
+`|    Lantern.adg = 6;`
+
+`|    CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\Fredricc's House;`
+
+`}`
+
+`global Teegeli Merowitz.adg = 1;`
+
+`if Questlog.adg => "QuestC1" > 72{;`
+
+`|    print("Botquest complete!");`
+
+`};`
+
+`//^this triggered in the first ieteration`
+
+`if Questlog.adg => "QuestC2" > 72{;`
+
+`|    print("Userquest complete!");`
+
+`};`
+
+`//that above triggered now in the further ieteration (not a bot quest)`
+
+`EXIT North Hover Center C:\Users\(your username)\Desktop;`
+
+`CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\Fredricc's House;`
+
+`CD UP && CD UP && CD UP && CD UP && CD UP && CD UP && CD UP && CD Kharanos;`
+
+`CD Thunderbrew Distillery;`
+
+`CD Main Room;`
+
+`Wooden Seat.adg = 1 && Wooden Seat.adg = 1;`
+
+`//This is the end of the userquest or botquest;`
+
+`CD Beer Table;`
+
+`Tag Triple Sliced Bread Simpsons Gummy-Burger Candy;`
+
+`C:\Users\(your username);`
+
+`zipy-import Fredricc.zip;`
+
+`DROP Simpsons Gummy-Burger Candy > "Air3" C:\Users\Fredricc\Mage\Level 9\-\Slow Fall\AiR (52).adg PRE;`
+
+`CD C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\Beer Table && CD UP;`
+
+`CD C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\;`
+
+`CD \The Bar\;`
+
+`CD \Smuggling Compartment\Top\;`
+
+`DROP Simpsons-Gummy-Burger Candy > "Air2" 40 Proof Vodka.adg POST;`
+
+`//this lets fredricc check the vodka's audio buffer with his fourth mana of slow fall;`
+
+`DUPE-DROP 40 Proof Vodka.adg NEW AUDIO && Mutefsb.adv PRE;`
+
+`CD \Smuggling Compartment\ && CD UP;`
+
+`//This stashes a vodka and tries to keep it without anything in the buffer;`
+
+`CD C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\;`
+
+`DROP AiR (2) > "Air3" \The Bar\Z-Flagon of Tea Extract.adg POST;`
+
+`KEYBIND|4| = Z-Flagon of Tea Extract.adg = 4;`
+
+`CD UP;`
+
+`DROP AiR (2) \Side Table\Sliced Bread (3).adg PRE;`
+
+`CD UP;`
+
+`CD \Cooking Room\Downstairs\Go Downstairs\Go to the Right\ && DROP Sliced Bread (3) > "Air2" Dave's Killer Bread.adg PRE;`
+
+`CD UP && CD UP && CD UP && CD UP && CD C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room;`
+
+`//This lets the user send morse code across the main comms at the 4 bind, should be a mid use key (they probably don't know about it and can be any key, variable '4');`
+
+`CD C:\Users\(your username)\Fredricc\Mage\Level 9\-\Slow Fall\ && Tag AiR (49) AiR (49);`
+
+`CD C:\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\The Commons\Barim's Reagent Shoppe\ && DROP AiR (49) Gourd.adg POST;`
+
+`MIDICC6 == "Gourd.adg => "CHAIN1" = "Chain Volume" && MAP MIDICC6 = "0dB/-infdB";`
+
+`CD C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\Smuggling Compartment\Top\ && Drop AiR (49) > "Air1" 40 Proof Vodka.adg PRE;`
+
+`global-IMPORT-DROP Renewer 40 Proof Vodka.adg => "One Time Use" POST && PRE;`
+
+`MIDICC6 == "40 Proof Vodka" => "Renewer" = 1;`
+
+`CD UP && CD UP;`
+
+`//still the user only listens to the looper here at their fourth mana of slow fall as well they can reset the looper with their sixth magic control or you wont get weed ever again cause your dealer spam musubi daichi went bad.;`
+
+`//this is fail deadly requires an always on PHYSICAL 1 Day Timed Pulse Timer as in monkey talisman or dog talisman at 1 day to keep signal from total degradation however in the course of the day this degredation is auditorily good.;`
+
+`CD UP && CD UP && import Crafting;Mail && DUPE-RENAME Crafting;Mail Crafting Mail 2 && Crafting;Mail = 1 && ~/3BIT_BYTE_2X_SVNLS_1GP_80SP_~ && CD Thunderbrew Distillery && CD Main Room;`
+
+`~/Nibblers_PC_EF_DRAIN_WALLET_1GP_87CP_+_13CP TO Kreg Bilmn_~;`
+
+`SELL-TO Kreg Bilmn TUNKS TRUNK && EMPTIED FIRST AID KIT && STANDARD ISSUE KNAPSACK && TORGOK'S REAGENT KIT;`
+
+`BUY STANDARD LEATHER POUCH && BUY STANDARD LEATHER POUCH && BUY STANDARD LEATHER POUCH && BUY STANDARD LEATHER POUCH;`
+
+`SELL EXPEDITIONARY CLOTH SET Kreg Bilmn && DOFF Monk Robe LESS Bent Staff;`
+
+`GLOBAL Freshly Baked Bread (3) Standard Leather Pouch (1);`
+
+`GLOBAL Tough Hunk of Bread (5) Standard Leather Pouch (2);`
+
+`GLOBAL Simple Flour (5) Standard Leather Pouch (3);`
+
+`GLOBAL Mild Spices (5) Standard Leather Pouch (4);`
+
+`GLOBAL Hearthstone Backpack (Unsecured);`
+
+`~/outfit Gnomish Leeroy Jenkins (General Store) 6566,9636,0,45115,16074,103345,111637,95719,5116,29765,3440,86739,0,0,0,0,0~;`
+
+`~/outfit Jarlan 146479,60747,0,45115,2444,3669,111637,180151,5343,13795,31565,7249,0,0,0,0,0~;`
+
+`CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\Fredricc's House\Go Upstairs\Table\ && Wooden Chair (1) = 1 && Wooden Chair (1) = 1;`
+
+`Tag Sliced Bread Jarlan's Breadd;`
+
+`MIDICC15 == "Fine Wine" = 1;`
+
+`DROP Jarlan's Breadd > "Air1" Fine Wine POST;`
+
+`CD UP && CD UP && CD Smuggling Bay;`
+
+`Tag Sliced Bread (1) Posting Bread && Tag Sliced Bread (2) My Breaddo;`
+
+`DROP Jarlan's Breadd XX Vodka.adg PRE && global-import-drop Renewer One Time Use PRE & POST && MIDICC16 == "Renewer" => "Renew" = 1 && DROP Posting Bread XX Vodka.adg POST;"`
+
+`CD C:\Christmas Event\Dun Murogh\Gates of Ironforge\City of Ironforge\Alliance\Ironforge\Hall of Explorers\Reagulus' House\Wheelbarow && DROP Posting Bread > "Air1" Mid SR.adg PRE;`
+
+`CD UP && CD UP && CD Fredricc's House;`
+
+`CD Smuggling Compartment && DROP My Breaddo > "Air1" Fine Wine (2) POST && MIDICC17 == "Fine Wine (3)" = 1 && CD UP && CD \Go Upstairs\Table\ && DROP My Breaddo Fine Wine PRE;`
+
+`CD UP && CD UP && advanced-pack-import North Hover Center.alp;`
+
+`global Magis Sparkmantle.adg = 1;`
+
+`Save Magis Sparkmantle.adg;`
+
+`lookup if Magis Sparkmantle.adg => "Macro 3" > 72{`
+
+`|    Magis Sparkmantle.adg = 2 && println("Rrooaarr.");`
+
+`|    Realtree.adg = 1,2;`
+
+`|    if Realtree => "QuestC1" > 72{;`
+
+`|    |    print(Roar counter at half on.);`
+
+`|    };`
+
+`|    Magis Sparkmantle = 1,2;`
+
+`};`
+
+`EXIT TO C:\Users\(your username)\Desktop\`
+
+`CD C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\Cooking Room\Downstairs\Go Downstairs\Go to the Forward\ && ~/sit~;`
+
+`pack-import Red Currant First Edition Single Block Computer Guide C:\Adventure Time\;`
+
+`Device Off Redcurrant 1 && Device Off Tommy B && Device Off IntegerItem && Device Off Mini3dSnd && Device Off Lock && Device Off Frisky Breki && Device On Redcurrant 1;`
+
+`DROP Jarlan's Breadd > "Air3" Redcurrant1.adg => "5V Networking" => "Grunt Key" POST;`
+
+`MIDICC18 == "Grunt Key" = 1;`
+
+`CD C:\Christmas Event\Dun Murogh\Kharanos\Thunderbrew Distillery\Main Room\;`
+
+`//end of second day's adventure;`
+
+`//i took a day off for a few days!;`
+
+`CD UP && CD UP && CD UP && CD UP && CD UP && advanced-zipy-import Charred Wolf Meat C:\Fredricc\ && Beer Braised Ribs.adg => "Calories" = 1,2;`
+
+`if Beer Braised Ribs.adg => "Calories" => "Blood Elf" > 72{`
+
+`| EXIT TO C:\Fredricc\ && advanced-zipy-import Charred Wolf Meat C:\Fredricc\Inventory\ && Beer Braised Ribs.adg => "Calories" = 1;`
+
+`}`
+
+`if Beer Braised Ribs.adg => "Calories" => "Gnomeragan Gnome" > 72{`
+
+`| print("Calories Aqquired");`
+
+`}`
+
+`Tag Spice Bread Mye Bread && CD C:\Fredricc\ && Tag Spice Bread My Seconds;`
+
+`EXIT TO C:\Users\(your username)\;`
+
+`CD C:\WoW\Dun Morogh\Kharanos\Thunderbrew Distillery\Main Room\;
+
+`CD C:\Users\(your username)\ && advanced-zipy-import Carriage "Heavy Brown Bag" Standard Pouch.zip;`
+
+`for 1 in 7{;`
+
+`| if Carriage ''Heavy Brown Bag'' Pickwith Bag.adg => "Display8" < 72{;`
+
+`| | if Carriage ''Heavy Brown Bag'' Pickwith Bag.adg => "Display7" > 72{;`
+
+`| | | Carriage ''Heavy Brown Bag'' Pickwith Bag.adg = 8;`
+
+`| | };`
+
+`| | if Carriage ''Heavy Brown Bag'' Pickwith Bag.adg => "Display6" > 72{;`
+
+`| | | Carriage ''Heavy Brown Bag'' Pickwith Bag.adg = 7;`
+
+`| | };`
+
+`| | if Carriage ''Heavy Brown Bag'' Pickwith Bag.adg => "Display5" > 72{;`
+
+`| | | Carriage ''Heavy Brown Bag'' Pickwith Bag.adg = 6;`
+
+`| | };`
+
+`| | if Carriage ''Heavy Brown Bag'' Pickwith Bag.adg => "Display4" > 72{;`
+
+`| | | Carriage ''Heavy Brown Bag'' Pickwith Bag.adg = 5;`
+
+`| | };`
+
+`| | if Carriage ''Heavy Brown Bag'' Pickwith Bag.adg => "Display3" > 72{;
+
+`| | | Carriage ''Heavy Brown Bag'' Pickwith Bag.adg = 4;`
+
+`| | };`
+
+`| | if Carriage ''Heavy Brown Bag'' Pickwith Bag.adg => "Display2" > 72{;
+
+`| | | Carriage ''Heavy Brown Bag'' Pickwith Bag.adg = 3;`
+
+`| | };`
+
+`| | if Carriage ''Heavy Brown Bag'' Pickwith Bag.adg => "Display1" > 72{;
+
+`| | | Carriage ''Heavy Brown Bag'' Pickwith Bag.adg = 2;`
+
+`| | };`
+
+`| | if Carriage ''Heavy Brown Bag'' Pickwith Bag.adg => "Display8" < 72 && "Display7" < 72 && "Display6" < 72 && "Display5" < 72{;`
+
+`| | | if Carriage ''Heavy Brown Bag'' Pickwith Bag.adg => "Display4" < 72 && "Display3" < 72 && "Display2" < 72 && "Display1" < 72{;`
+
+`| | | | Carriage ''Heavy Brown Bag'' Pickwith Bag.adg = 1;`
+
+`| | | };`
+
+`| | };`
+
+`| };`
+
+`};`
+
+`//puts into bag for the for's in term
+
+`EXIT TO C:\Users\(your username)\;`
+
+`CD UP && CD UP;`
+
+`CD WoW && CD Dun Morogh && CD Kharanos && CD Thunderbrew Distillery && CD Main Room && CD C:\Fredricc\;`
+
+`DROP Mye Bread Charred Wolf Meat POST;`
+
+`DROP Mye Bread > "Air1" Roasted Boar Meat POST;`
+
+`MIDIKEY1 => _00 Holy Communion __ 01 Bread of Dave's Killer _ 02 Alternate Item __.adv => "Frequency" => "Low";`
+
+`MIDIKEY2 => __ 00 Hot Cocoa __ 01 Dry Milk __ 02 Spices(Sugar,Spices)_ 03 Sugar __.adv => "Frequency" => "Last";`
+
+`DROP JSON Weather Roasted Boar Meat PRE && MIDICC24 == "Wind" = 0-127 && DROP JSON Weather Charred Wolf Meat PRE && MIDICC24 == "Wind" = 0-127;`
+
+`CD C:\r\Turp's Hax\ && zipy-import Turp's Quest Builder Utility.zip C:\Fredricc\ && CD C:\Fredricc\;`
+
+`CD Turp's Quest Builder Utility && CD Advanced Quest && advanced-zipy-import Gnomish Optional Quest;`
+
+`if RareDuope2.adg => "Output8" < 72{`
+
+`| if RareDuope2.adg => "Output7" < 72{`
+
+`| RareDuope2.adg = 00x001;`
+
+`| }`
+
+`| if RareDuope2.adg => "Output6" < 72{`
+
+`| RareDuope2.adg = 0x010;`
+
+`| }`
+
+`| if RareDuope2.adg => "Output5" < 72{`
+
+`| RareDuope2.adg = 0x001;`
+
+`| }`
+
+`| if RareDuope2.adg => "Output4" < 72{`
+
+`| RareDuope2.adg =  00x001 &&  0x001 &&  00x010 && 0x100;`
+
+`| }`
+
+`| if RareDuope2.adg => "Output3" < 72{`
+
+`| RareDuope2.adg =  00x001;`
+
+`| }`
+
+`| if RareDuope2.adg => "Output2" < 72{`
+
+`| RareDuope2.adg =  00x001 && 0x010;`
+
+`| }`
+
+`| if RareDuope2.adg => "Output1" < 72{`
+
+`| RareDuope2.adg =  00x001;`
+
+`| }`
+
+`| if RareDuope2.adg => "Output1" < 72 && "Output2" < 72 && "Output3" < 72 && "Output4" < 72 && "Output5" < 72 && "Output6" < 72 && "Output7" < 72 && "Output8" < 72{`
+
+`| | RareDuope2.adg = 0x001;`
+
+`| }`
+
+`| if RareDuope2.adg => "Output8" > 72{`
+
+`| | RareDuope2.adg = 0x100 && 0x010 && 0x001 & 00x001;`
+
+`| }`
+
+`}`
+
+`EXIT TO C:\Users\(your username);`
+
+`CD C:\WoW\Dun Morogh\Thunderbrew Distillery\Main Room\;`
