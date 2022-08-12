@@ -818,7 +818,7 @@
 
 `EXIT TO C:\Users\(your username)\;`
 
-`CD C:\WoW\Dun Morogh\Kharanos\Thunderbrew Distillery\Main Room\;
+`CD C:\WoW\Dun Morogh\Kharanos\Thunderbrew Distillery\Main Room\;`
 
 `CD C:\Users\(your username)\ && advanced-zipy-import Carriage "Heavy Brown Bag" Standard Pouch.zip;`
 
@@ -882,7 +882,7 @@
 
 `};`
 
-`//puts into bag for the for's in term
+`//puts into bag for the for's in term`
 
 `EXIT TO C:\Users\(your username)\;`
 
