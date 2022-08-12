@@ -904,51 +904,51 @@
 
 `CD Turp's Quest Builder Utility && CD Advanced Quest && advanced-zipy-import Gnomish Optional Quest;`
 
-`if RareDuope2.adg => "Output8" < 72{`
+`if RareDuope2.adg => "Output8" < 72{;`
 
-`| if RareDuope2.adg => "Output7" < 72{`
+`| if RareDuope2.adg => "Output7" < 72{;`
 
 `| | RareDuope2.adg = 00x001;`
 
-`| }`
+`| };`
 
-`| if RareDuope2.adg => "Output6" < 72{`
+`| if RareDuope2.adg => "Output6" < 72{;`
 
 `| | RareDuope2.adg = 0x010;`
 
-`| }`
+`| };`
 
-`| if RareDuope2.adg => "Output5" < 72{`
+`| if RareDuope2.adg => "Output5" < 72{;`
 
 `| | RareDuope2.adg = 0x001;`
 
-`| }`
+`| };`
 
-`| if RareDuope2.adg => "Output4" < 72{`
+`| if RareDuope2.adg => "Output4" < 72{;`
 
 `| | RareDuope2.adg =  00x001 &&  0x001 &&  00x010 && 0x100;`
 
-`| }`
+`| };`
 
-`| if RareDuope2.adg => "Output3" < 72{`
+`| if RareDuope2.adg => "Output3" < 72{;`
 
 `| | RareDuope2.adg =  00x001;`
 
-`| }`
+`| };`
 
-`| if RareDuope2.adg => "Output2" < 72{`
+`| if RareDuope2.adg => "Output2" < 72{;`
 
 `| | RareDuope2.adg =  00x001 && 0x010;`
 
-`| }`
+`| };`
 
-`| if RareDuope2.adg => "Output1" < 72{`
+`| if RareDuope2.adg => "Output1" < 72{;`
 
 `| | RareDuope2.adg =  00x001;`
 
-`| }`
+`| };`
 
-`| if RareDuope2.adg => "Output1" < 72 && "Output2" < 72 && "Output3" < 72 && "Output4" < 72 && "Output5" < 72 && "Output6" < 72 && "Output7" < 72 && "Output8" < 72{`
+`| if RareDuope2.adg => "Output1" < 72 && "Output2" < 72 && "Output3" < 72 && "Output4" < 72 && "Output5" < 72 && "Output6" < 72 && "Output7" < 72 && "Output8" < 72{;`
 
 `| | RareDuope2.adg = 0x001;`
 
@@ -956,7 +956,7 @@
 
 `}`
 
-`if RareDuope2.adg => "Output8" > 72{`
+`if RareDuope2.adg => "Output8" > 72{;`
 
 `RareDuope2.adg = 0x100 && 0x010 && 0x001 & 00x001;`
 
