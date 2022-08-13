@@ -1,10 +1,10 @@
-`lookup if Sucrose3.adg => "Macro 7" > 72{`
+`global lookup if Sucrose3.adg => "Macro 7" > 72{;`
 
 `| import Sucrose3.adg && Sucrose3.adg = 1;`
 
 `| var lmn = 0;`
 
-`}`
+`};`
 
 `lmn += 1;`
 
