@@ -8,7 +8,7 @@
 
 `lmn += 1;`
 
-`zipy-import Dun Morogh C:\WoW|lmn|\;`
+`zipy-import Dun Morogh.zip C:\WoW|lmn|\;`
 
 `Global Device Off Dun Morogh.zip;`
 
